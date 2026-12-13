@@ -1,0 +1,6321 @@
+{
+  "course": "PHY101",
+  "title": "PHY101 Practice CBT Question Bank",
+  "version": "1.0.0",
+  "instructions": "Students enter their name before starting. Questions are grouped by topic. Each question has four options, one correct answer, and an explanation.",
+  "studentInput": {
+    "fields": [
+      "name"
+    ]
+  },
+  "topics": [
+    {
+      "id": "space_time",
+      "name": "Space, Time and Space-Time",
+      "questions": [
+        {
+          "id": "ST001",
+          "question": "In classical mechanics, space is commonly described as the extent in which physical positions and events are located. How many spatial dimensions are used in the usual model?",
+          "options": [
+            {
+              "id": "A",
+              "text": "One"
+            },
+            {
+              "id": "B",
+              "text": "Two"
+            },
+            {
+              "id": "C",
+              "text": "Three"
+            },
+            {
+              "id": "D",
+              "text": "Four"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Ordinary physical space is described using three spatial dimensions: length, width and height.",
+          "source": "PHY101 CA Complied Questions (Edward cares), question 79 (adapted)"
+        },
+        {
+          "id": "ST002",
+          "question": "What is space-time?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The separation of time from space"
+            },
+            {
+              "id": "B",
+              "text": "A combination of space and time into a single continuum"
+            },
+            {
+              "id": "C",
+              "text": "The idea that time is always absolute"
+            },
+            {
+              "id": "D",
+              "text": "A unit used only in classical mechanics"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Space-time combines the three dimensions of space and one dimension of time into a four-dimensional framework used to describe events.",
+          "source": "PHY101 CA Complied Questions (Edward cares), question 39"
+        },
+        {
+          "id": "ST003",
+          "question": "A space-time diagram is commonly used to represent:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Events in a four-dimensional space-time framework"
+            },
+            {
+              "id": "B",
+              "text": "Only the mass of an object"
+            },
+            {
+              "id": "C",
+              "text": "The temperature of a body"
+            },
+            {
+              "id": "D",
+              "text": "Only three-dimensional shapes"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "A space-time diagram represents events by specifying where and when they occur.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, PHY 101 2025 CBT EXAM, question 16 (adapted)"
+        },
+        {
+          "id": "ST004",
+          "question": "In physics, an event is specified by which pair of information?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Its position and time"
+            },
+            {
+              "id": "B",
+              "text": "Its speed and acceleration"
+            },
+            {
+              "id": "C",
+              "text": "Its force and energy"
+            },
+            {
+              "id": "D",
+              "text": "Its mass and temperature"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "An event is something that occurs at a particular place and at a particular time.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST005",
+          "question": "Which coordinate is commonly used to represent time in a space-time description?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The mass coordinate"
+            },
+            {
+              "id": "B",
+              "text": "The force coordinate"
+            },
+            {
+              "id": "C",
+              "text": "The time coordinate"
+            },
+            {
+              "id": "D",
+              "text": "The temperature coordinate"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Space-time descriptions use spatial coordinates together with a time coordinate.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST006",
+          "question": "How many coordinates are required to locate an event in ordinary four-dimensional space-time?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Four"
+            },
+            {
+              "id": "B",
+              "text": "Two"
+            },
+            {
+              "id": "C",
+              "text": "Three"
+            },
+            {
+              "id": "D",
+              "text": "One"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Three coordinates specify spatial position and one specifies time.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST007",
+          "question": "Which statement best describes an event in relativity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Something occurring at a definite place and time"
+            },
+            {
+              "id": "B",
+              "text": "A force acting only in space"
+            },
+            {
+              "id": "C",
+              "text": "A path with no time interval"
+            },
+            {
+              "id": "D",
+              "text": "A body with zero mass"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "An event is identified by both where and when it occurs.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST008",
+          "question": "In a one-dimensional motion graph, what does the horizontal position axis usually represent?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Temperature"
+            },
+            {
+              "id": "B",
+              "text": "Electric charge"
+            },
+            {
+              "id": "C",
+              "text": "Mass"
+            },
+            {
+              "id": "D",
+              "text": "Position"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "A position-time graph plots position against time.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST009",
+          "question": "What is the SI base unit of time?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kilogram"
+            },
+            {
+              "id": "B",
+              "text": "Kelvin"
+            },
+            {
+              "id": "C",
+              "text": "Second"
+            },
+            {
+              "id": "D",
+              "text": "Metre"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "The second (s) is the SI base unit for time.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST010",
+          "question": "Which of these is a unit of length?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kelvin"
+            },
+            {
+              "id": "B",
+              "text": "Second"
+            },
+            {
+              "id": "C",
+              "text": "Metre"
+            },
+            {
+              "id": "D",
+              "text": "Ampere"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Length is measured in metres in the SI system.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST011",
+          "question": "In classical mechanics, time is generally treated as:",
+          "options": [
+            {
+              "id": "A",
+              "text": "A measure of mass"
+            },
+            {
+              "id": "B",
+              "text": "A fourth spatial direction only"
+            },
+            {
+              "id": "C",
+              "text": "A universal parameter"
+            },
+            {
+              "id": "D",
+              "text": "A vector force"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "In Newtonian mechanics, time is treated as universal and independent of the observer.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST012",
+          "question": "What does the term 'spatial dimension' refer to?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A unit of energy"
+            },
+            {
+              "id": "B",
+              "text": "A measure of duration"
+            },
+            {
+              "id": "C",
+              "text": "An independent direction in which position can be measured"
+            },
+            {
+              "id": "D",
+              "text": "A type of force"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "A spatial dimension is an independent coordinate direction.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST013",
+          "question": "Which of the following is not one of the three ordinary spatial dimensions?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Time"
+            },
+            {
+              "id": "B",
+              "text": "Width"
+            },
+            {
+              "id": "C",
+              "text": "Length"
+            },
+            {
+              "id": "D",
+              "text": "Height"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Length, width and height are spatial dimensions; time is a separate coordinate.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST014",
+          "question": "A point in space-time represents:",
+          "options": [
+            {
+              "id": "A",
+              "text": "A force vector only"
+            },
+            {
+              "id": "B",
+              "text": "A unit of temperature"
+            },
+            {
+              "id": "C",
+              "text": "A single event"
+            },
+            {
+              "id": "D",
+              "text": "A complete object's mass"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "A point in space-time identifies one event at a particular position and time.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST015",
+          "question": "Which pair consists of physical quantities used to describe an event?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Position and time"
+            },
+            {
+              "id": "B",
+              "text": "Force and power"
+            },
+            {
+              "id": "C",
+              "text": "Density and pressure"
+            },
+            {
+              "id": "D",
+              "text": "Mass and charge"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "An event is described by its location and its time of occurrence.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST016",
+          "question": "What is the usual number of spatial dimensions in everyday experience?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Four"
+            },
+            {
+              "id": "B",
+              "text": "Three"
+            },
+            {
+              "id": "C",
+              "text": "Five"
+            },
+            {
+              "id": "D",
+              "text": "Two"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Everyday space is described by three independent spatial coordinates.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST017",
+          "question": "Which statement about space-time is correct?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It combines space and time in one framework"
+            },
+            {
+              "id": "B",
+              "text": "It contains only time"
+            },
+            {
+              "id": "C",
+              "text": "It excludes spatial position"
+            },
+            {
+              "id": "D",
+              "text": "It is another name for mass"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Space-time treats spatial and temporal coordinates as parts of one framework.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST018",
+          "question": "The time interval between two events is measured in:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kilograms"
+            },
+            {
+              "id": "B",
+              "text": "Newtons"
+            },
+            {
+              "id": "C",
+              "text": "Metres"
+            },
+            {
+              "id": "D",
+              "text": "Seconds"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Time intervals are measured in seconds in SI.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST019",
+          "question": "Which graph can show how an object's position changes with time?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Pressure-volume unit chart only"
+            },
+            {
+              "id": "B",
+              "text": "Temperature-mass graph"
+            },
+            {
+              "id": "C",
+              "text": "Mass-charge graph"
+            },
+            {
+              "id": "D",
+              "text": "Position-time graph"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "A position-time graph shows position as a function of time.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST020",
+          "question": "If two events occur at the same place but at different times, they have:",
+          "options": [
+            {
+              "id": "A",
+              "text": "The same spatial coordinates but different time coordinates"
+            },
+            {
+              "id": "B",
+              "text": "Different spatial coordinates and same time"
+            },
+            {
+              "id": "C",
+              "text": "No coordinates"
+            },
+            {
+              "id": "D",
+              "text": "Identical space-time coordinates"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Their positions match, but their time coordinates differ.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST021",
+          "question": "If two events occur at the same time but at different places, they have:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Identical coordinates"
+            },
+            {
+              "id": "B",
+              "text": "No time coordinate"
+            },
+            {
+              "id": "C",
+              "text": "Different times and same position"
+            },
+            {
+              "id": "D",
+              "text": "The same time coordinate but different spatial coordinates"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "The events share a time coordinate but have different positions.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST022",
+          "question": "Which is the best description of duration?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The mass of a body"
+            },
+            {
+              "id": "B",
+              "text": "The rate of change of velocity"
+            },
+            {
+              "id": "C",
+              "text": "The distance between two objects"
+            },
+            {
+              "id": "D",
+              "text": "The time interval between two events"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Duration is the elapsed time between a starting event and an ending event.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST023",
+          "question": "Which quantity is used to locate an object along a straight line?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Three time coordinates"
+            },
+            {
+              "id": "B",
+              "text": "Only its acceleration"
+            },
+            {
+              "id": "C",
+              "text": "One spatial coordinate"
+            },
+            {
+              "id": "D",
+              "text": "Mass and temperature"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "A one-dimensional position can be specified by one coordinate.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST024",
+          "question": "In a space-time diagram, a worldline represents:",
+          "options": [
+            {
+              "id": "A",
+              "text": "The history of an object's motion through space-time"
+            },
+            {
+              "id": "B",
+              "text": "The object's chemical composition"
+            },
+            {
+              "id": "C",
+              "text": "Its mass distribution only"
+            },
+            {
+              "id": "D",
+              "text": "A graph of pressure against volume"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "A worldline traces the sequence of space-time events associated with an object.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST025",
+          "question": "Which statement distinguishes space from time in ordinary mechanics?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Both are units of energy"
+            },
+            {
+              "id": "B",
+              "text": "Space measures mass while time measures force"
+            },
+            {
+              "id": "C",
+              "text": "Space describes location while time describes when events occur"
+            },
+            {
+              "id": "D",
+              "text": "Time describes direction only"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Space specifies where; time specifies when.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST026",
+          "question": "What does a coordinate system provide in physics?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A source of energy"
+            },
+            {
+              "id": "B",
+              "text": "A method of changing mass"
+            },
+            {
+              "id": "C",
+              "text": "A reference for assigning positions"
+            },
+            {
+              "id": "D",
+              "text": "A type of friction"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Coordinates allow positions to be described relative to an agreed reference.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST027",
+          "question": "The SI unit of a time interval is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "m"
+            },
+            {
+              "id": "B",
+              "text": "kg"
+            },
+            {
+              "id": "C",
+              "text": "N"
+            },
+            {
+              "id": "D",
+              "text": "s"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "The symbol s represents the second.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "ST028",
+          "question": "Which of the following is a correct example of an event?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A particle passing a marked point at 2 seconds"
+            },
+            {
+              "id": "B",
+              "text": "A particle's mass alone"
+            },
+            {
+              "id": "C",
+              "text": "A force value without location or time"
+            },
+            {
+              "id": "D",
+              "text": "A metre stick with no observation"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "An event requires a place and a time.",
+          "source": "Newly authored PHY101 practice question"
+        }
+      ]
+    },
+    {
+      "id": "time_dilation",
+      "name": "Time Dilation",
+      "questions": [
+        {
+          "id": "TD001",
+          "question": "According to special relativity, what happens to a moving clock as observed by a stationary observer?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It is observed to run slower"
+            },
+            {
+              "id": "B",
+              "text": "It is observed to run faster"
+            },
+            {
+              "id": "C",
+              "text": "It stops permanently"
+            },
+            {
+              "id": "D",
+              "text": "Its time interval becomes zero"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Time dilation means that a clock moving relative to an observer is measured to tick more slowly than a clock at rest in that observer's frame.",
+          "source": "Supplementary question added because this topic was not found in the uploaded PDFs"
+        },
+        {
+          "id": "TD002",
+          "question": "Which expression gives the time-dilation relationship?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Δt = Δt₀√(1 − v²/c²)"
+            },
+            {
+              "id": "B",
+              "text": "Δt = Δt₀/√(1 − v²/c²)"
+            },
+            {
+              "id": "C",
+              "text": "Δt = v/t"
+            },
+            {
+              "id": "D",
+              "text": "Δt = mc²"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "The Lorentz factor is γ = 1/√(1 − v²/c²). The time interval measured in the observer's frame is Δt = γΔt₀, where Δt₀ is the proper time.",
+          "source": "Supplementary question added because this topic was not found in the uploaded PDFs"
+        },
+        {
+          "id": "TD003",
+          "question": "What is proper time?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The time interval multiplied by mass"
+            },
+            {
+              "id": "B",
+              "text": "The longest possible time interval"
+            },
+            {
+              "id": "C",
+              "text": "The time measured only on Earth"
+            },
+            {
+              "id": "D",
+              "text": "The time interval measured in the frame where the two events occur at the same place"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Proper time is measured in the frame in which the two events occur at the same spatial location.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD004",
+          "question": "What symbol commonly represents the Lorentz factor?",
+          "options": [
+            {
+              "id": "A",
+              "text": "ρ"
+            },
+            {
+              "id": "B",
+              "text": "γ"
+            },
+            {
+              "id": "C",
+              "text": "λ"
+            },
+            {
+              "id": "D",
+              "text": "β"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "The Lorentz factor is commonly denoted by gamma, γ.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD005",
+          "question": "What is the value of the Lorentz factor when relative speed is zero?",
+          "options": [
+            {
+              "id": "A",
+              "text": "1"
+            },
+            {
+              "id": "B",
+              "text": "Infinite"
+            },
+            {
+              "id": "C",
+              "text": "2"
+            },
+            {
+              "id": "D",
+              "text": "0"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "At v = 0, γ = 1/√(1 − 0) = 1.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD006",
+          "question": "As an object's speed approaches the speed of light, the Lorentz factor:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Becomes negative"
+            },
+            {
+              "id": "B",
+              "text": "Remains one"
+            },
+            {
+              "id": "C",
+              "text": "Increases without bound"
+            },
+            {
+              "id": "D",
+              "text": "Approaches zero"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "The denominator √(1 − v²/c²) approaches zero as v approaches c, so γ grows.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD007",
+          "question": "Which symbol is commonly used for the speed of light in vacuum?",
+          "options": [
+            {
+              "id": "A",
+              "text": "c"
+            },
+            {
+              "id": "B",
+              "text": "h"
+            },
+            {
+              "id": "C",
+              "text": "g"
+            },
+            {
+              "id": "D",
+              "text": "G"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "The speed of light in vacuum is conventionally represented by c.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD008",
+          "question": "Time dilation is a consequence of:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Archimedes' principle"
+            },
+            {
+              "id": "B",
+              "text": "Newton's law of gravitation only"
+            },
+            {
+              "id": "C",
+              "text": "The law of cooling"
+            },
+            {
+              "id": "D",
+              "text": "Special relativity"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Time dilation is one of the predictions of Einstein's special theory of relativity.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD009",
+          "question": "If a clock is at rest relative to an observer, what is its relative speed in that observer's frame?",
+          "options": [
+            {
+              "id": "A",
+              "text": "c"
+            },
+            {
+              "id": "B",
+              "text": "2c"
+            },
+            {
+              "id": "C",
+              "text": "Zero"
+            },
+            {
+              "id": "D",
+              "text": "Infinite"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "A clock at rest in the observer's frame has zero relative speed.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD010",
+          "question": "When v = 0, the time-dilation formula predicts that the observed interval is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Equal to the proper time"
+            },
+            {
+              "id": "B",
+              "text": "Twice the proper time"
+            },
+            {
+              "id": "C",
+              "text": "Zero"
+            },
+            {
+              "id": "D",
+              "text": "Half the proper time"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "With γ = 1, Δt = γΔt₀ = Δt₀.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD011",
+          "question": "In the time-dilation formula, what does v represent?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The gravitational force"
+            },
+            {
+              "id": "B",
+              "text": "The time interval"
+            },
+            {
+              "id": "C",
+              "text": "The object's volume"
+            },
+            {
+              "id": "D",
+              "text": "The relative speed between the frames"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "The formula uses the relative speed between the clock's rest frame and the observer's frame.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD012",
+          "question": "In the time-dilation formula, what does c represent?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The object's acceleration"
+            },
+            {
+              "id": "B",
+              "text": "The speed of light in vacuum"
+            },
+            {
+              "id": "C",
+              "text": "The speed of sound"
+            },
+            {
+              "id": "D",
+              "text": "The circumference of a circle"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "c is the constant speed of light in vacuum.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD013",
+          "question": "Which interval is called proper time?",
+          "options": [
+            {
+              "id": "A",
+              "text": "v/c"
+            },
+            {
+              "id": "B",
+              "text": "γ"
+            },
+            {
+              "id": "C",
+              "text": "Δt₀"
+            },
+            {
+              "id": "D",
+              "text": "c²"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Δt₀ denotes the proper time interval.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD014",
+          "question": "If γ = 2 and proper time is 3 s, what time interval is measured in the observer's frame?",
+          "options": [
+            {
+              "id": "A",
+              "text": "3 s"
+            },
+            {
+              "id": "B",
+              "text": "9 s"
+            },
+            {
+              "id": "C",
+              "text": "6 s"
+            },
+            {
+              "id": "D",
+              "text": "1.5 s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Δt = γΔt₀ = 2 × 3 = 6 s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD015",
+          "question": "If γ = 1.5 and proper time is 4 s, what is the dilated interval?",
+          "options": [
+            {
+              "id": "A",
+              "text": "8 s"
+            },
+            {
+              "id": "B",
+              "text": "4 s"
+            },
+            {
+              "id": "C",
+              "text": "6 s"
+            },
+            {
+              "id": "D",
+              "text": "2.5 s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Δt = 1.5 × 4 = 6 s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD016",
+          "question": "If an observed time interval is 10 s and γ = 2, what is the proper time?",
+          "options": [
+            {
+              "id": "A",
+              "text": "5 s"
+            },
+            {
+              "id": "B",
+              "text": "10 s"
+            },
+            {
+              "id": "C",
+              "text": "12 s"
+            },
+            {
+              "id": "D",
+              "text": "20 s"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Δt₀ = Δt/γ = 10/2 = 5 s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD017",
+          "question": "Which condition is required in the usual time-dilation expression of special relativity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The object must have zero mass"
+            },
+            {
+              "id": "B",
+              "text": "The speed must exceed c"
+            },
+            {
+              "id": "C",
+              "text": "The object must be at rest in every frame"
+            },
+            {
+              "id": "D",
+              "text": "Relative motion at a speed less than c"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "The Lorentz factor applies for relative speeds below the speed of light.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD018",
+          "question": "At ordinary everyday speeds much smaller than c, time dilation is generally:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Exactly negative"
+            },
+            {
+              "id": "B",
+              "text": "Very small"
+            },
+            {
+              "id": "C",
+              "text": "Extremely large"
+            },
+            {
+              "id": "D",
+              "text": "Always infinite"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "When v is much smaller than c, γ is very close to 1, so the effect is tiny.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD019",
+          "question": "Which statement about time dilation is correct?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Only stationary clocks experience it"
+            },
+            {
+              "id": "B",
+              "text": "Different inertial observers can measure different time intervals between events"
+            },
+            {
+              "id": "C",
+              "text": "All observers must measure identical intervals"
+            },
+            {
+              "id": "D",
+              "text": "Time dilation changes an object's mass into time"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Relativity allows observers in relative motion to measure different elapsed times.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD020",
+          "question": "A clock moving relative to an inertial observer is measured by that observer to:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tick more slowly"
+            },
+            {
+              "id": "B",
+              "text": "Stop forever"
+            },
+            {
+              "id": "C",
+              "text": "Tick at a negative rate"
+            },
+            {
+              "id": "D",
+              "text": "Tick infinitely fast"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "The moving clock is measured to run slow relative to the observer's clock.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD021",
+          "question": "What happens to γ as v increases from zero toward c?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It increases"
+            },
+            {
+              "id": "B",
+              "text": "It changes sign"
+            },
+            {
+              "id": "C",
+              "text": "It decreases to zero"
+            },
+            {
+              "id": "D",
+              "text": "It remains constant"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "The Lorentz factor increases as the relative speed approaches c.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD022",
+          "question": "If proper time is 2 s and γ = 3, the dilated time is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "1 s"
+            },
+            {
+              "id": "B",
+              "text": "5 s"
+            },
+            {
+              "id": "C",
+              "text": "3 s"
+            },
+            {
+              "id": "D",
+              "text": "6 s"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Δt = γΔt₀ = 3 × 2 = 6 s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD023",
+          "question": "Which of these is the correct Lorentz factor?",
+          "options": [
+            {
+              "id": "A",
+              "text": "√(1 − v²/c²)"
+            },
+            {
+              "id": "B",
+              "text": "1 − v/c"
+            },
+            {
+              "id": "C",
+              "text": "v²/c²"
+            },
+            {
+              "id": "D",
+              "text": "1/√(1 − v²/c²)"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "The Lorentz factor is γ = 1/√(1 − v²/c²).",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD024",
+          "question": "Time dilation does not mean that a traveller personally notices their own clock:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Stopping at all times"
+            },
+            {
+              "id": "B",
+              "text": "Running backward"
+            },
+            {
+              "id": "C",
+              "text": "Moving faster than light"
+            },
+            {
+              "id": "D",
+              "text": "Running normally in their own rest frame"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "A clock measures proper time normally in its own rest frame; the difference appears when comparing frames.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD025",
+          "question": "Which quantity must be less than c in the Lorentz factor for a massive object's inertial frame?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The object's length"
+            },
+            {
+              "id": "B",
+              "text": "The object's mass"
+            },
+            {
+              "id": "C",
+              "text": "The proper time"
+            },
+            {
+              "id": "D",
+              "text": "The relative speed v"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "For physical inertial observers, relative speed is below c.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD026",
+          "question": "If γ = 1, what does this indicate in the time-dilation comparison?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The clock has stopped"
+            },
+            {
+              "id": "B",
+              "text": "There is no time dilation between the frames"
+            },
+            {
+              "id": "C",
+              "text": "The clock runs backward"
+            },
+            {
+              "id": "D",
+              "text": "The speed is greater than c"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "γ = 1 corresponds to zero relative speed in this comparison.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "TD027",
+          "question": "What is the main cause of time dilation between inertial frames in special relativity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The object's colour"
+            },
+            {
+              "id": "B",
+              "text": "Relative motion between the frames"
+            },
+            {
+              "id": "C",
+              "text": "Its shape"
+            },
+            {
+              "id": "D",
+              "text": "Its chemical composition"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Special-relativistic time dilation arises from relative motion between inertial frames.",
+          "source": "Newly authored PHY101 practice question"
+        }
+      ]
+    },
+    {
+      "id": "length_contraction",
+      "name": "Length Contraction",
+      "questions": [
+        {
+          "id": "LC001",
+          "question": "According to special relativity, how is the length of an object moving relative to an observer measured along its direction of motion?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Longer than its proper length"
+            },
+            {
+              "id": "B",
+              "text": "Shorter than its proper length"
+            },
+            {
+              "id": "C",
+              "text": "Always zero"
+            },
+            {
+              "id": "D",
+              "text": "Unchanged at every speed"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Length contraction means the measured length parallel to the direction of relative motion is shorter than the object's proper length.",
+          "source": "Supplementary question added because this topic was not found in the uploaded PDFs"
+        },
+        {
+          "id": "LC002",
+          "question": "Which expression represents relativistic length contraction?",
+          "options": [
+            {
+              "id": "A",
+              "text": "L = L₀√(1 − v²/c²)"
+            },
+            {
+              "id": "B",
+              "text": "L = L₀/√(1 − v²/c²)"
+            },
+            {
+              "id": "C",
+              "text": "L = mv"
+            },
+            {
+              "id": "D",
+              "text": "L = F/a"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "The contracted length is L = L₀/γ = L₀√(1 − v²/c²), where L₀ is proper length, v is relative speed and c is the speed of light.",
+          "source": "Supplementary question added because this topic was not found in the uploaded PDFs"
+        },
+        {
+          "id": "LC003",
+          "question": "What is proper length?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The length measured in the object's own rest frame"
+            },
+            {
+              "id": "B",
+              "text": "The object's width only"
+            },
+            {
+              "id": "C",
+              "text": "The distance travelled per second"
+            },
+            {
+              "id": "D",
+              "text": "The shortest length in every frame"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Proper length L₀ is measured in the frame where the object is at rest.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC004",
+          "question": "Length contraction occurs along which direction?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The direction of relative motion"
+            },
+            {
+              "id": "B",
+              "text": "Every direction equally"
+            },
+            {
+              "id": "C",
+              "text": "Only vertically"
+            },
+            {
+              "id": "D",
+              "text": "Only perpendicular to motion"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Only the dimension parallel to the relative motion is contracted.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC005",
+          "question": "Which symbol commonly represents proper length?",
+          "options": [
+            {
+              "id": "A",
+              "text": "F"
+            },
+            {
+              "id": "B",
+              "text": "γ"
+            },
+            {
+              "id": "C",
+              "text": "L₀"
+            },
+            {
+              "id": "D",
+              "text": "Δt"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "L₀ denotes the object's proper length.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC006",
+          "question": "What is the length-contraction equation?",
+          "options": [
+            {
+              "id": "A",
+              "text": "L = L₀√(1 − v²/c²)"
+            },
+            {
+              "id": "B",
+              "text": "L = mv"
+            },
+            {
+              "id": "C",
+              "text": "L = F/a"
+            },
+            {
+              "id": "D",
+              "text": "L = L₀/√(1 − v²/c²)"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "The measured length is L = L₀/γ = L₀√(1 − v²/c²).",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC007",
+          "question": "When relative speed is zero, measured length is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Zero"
+            },
+            {
+              "id": "B",
+              "text": "Twice proper length"
+            },
+            {
+              "id": "C",
+              "text": "Half proper length"
+            },
+            {
+              "id": "D",
+              "text": "Equal to proper length"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "At v = 0, the contraction factor is 1.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC008",
+          "question": "As relative speed approaches c, the measured length parallel to motion:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Becomes increasingly shorter"
+            },
+            {
+              "id": "B",
+              "text": "Becomes longer without limit"
+            },
+            {
+              "id": "C",
+              "text": "Becomes negative"
+            },
+            {
+              "id": "D",
+              "text": "Remains unchanged"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "The factor √(1 − v²/c²) decreases toward zero as v approaches c.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC009",
+          "question": "If L₀ = 10 m and γ = 2, what is the contracted length?",
+          "options": [
+            {
+              "id": "A",
+              "text": "10 m"
+            },
+            {
+              "id": "B",
+              "text": "5 m"
+            },
+            {
+              "id": "C",
+              "text": "20 m"
+            },
+            {
+              "id": "D",
+              "text": "2 m"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "L = L₀/γ = 10/2 = 5 m.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC010",
+          "question": "If L₀ = 12 m and γ = 3, what is the measured length?",
+          "options": [
+            {
+              "id": "A",
+              "text": "9 m"
+            },
+            {
+              "id": "B",
+              "text": "4 m"
+            },
+            {
+              "id": "C",
+              "text": "36 m"
+            },
+            {
+              "id": "D",
+              "text": "12 m"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "L = 12/3 = 4 m.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC011",
+          "question": "If the contracted length is 8 m and γ = 2, what is the proper length?",
+          "options": [
+            {
+              "id": "A",
+              "text": "8 m"
+            },
+            {
+              "id": "B",
+              "text": "10 m"
+            },
+            {
+              "id": "C",
+              "text": "4 m"
+            },
+            {
+              "id": "D",
+              "text": "16 m"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "L₀ = γL = 2 × 8 = 16 m.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC012",
+          "question": "Which observer measures the proper length of an object?",
+          "options": [
+            {
+              "id": "A",
+              "text": "An observer with no coordinate system"
+            },
+            {
+              "id": "B",
+              "text": "Only an observer moving at c"
+            },
+            {
+              "id": "C",
+              "text": "Every moving observer"
+            },
+            {
+              "id": "D",
+              "text": "An observer at rest relative to the object"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Proper length is measured in the object's rest frame.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC013",
+          "question": "Does length contraction affect the dimension perpendicular to the motion in standard special relativity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Yes, by the same factor"
+            },
+            {
+              "id": "B",
+              "text": "No"
+            },
+            {
+              "id": "C",
+              "text": "It doubles"
+            },
+            {
+              "id": "D",
+              "text": "It becomes zero"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "The transverse dimensions are unchanged; contraction occurs only parallel to motion.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC014",
+          "question": "Which factor determines the amount of length contraction?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The object's colour"
+            },
+            {
+              "id": "B",
+              "text": "The relative speed compared with c"
+            },
+            {
+              "id": "C",
+              "text": "Its temperature only"
+            },
+            {
+              "id": "D",
+              "text": "Its chemical type"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "The contraction depends on v/c through the Lorentz factor.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC015",
+          "question": "If γ = 1.25 and proper length is 5 m, the contracted length is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "1.25 m"
+            },
+            {
+              "id": "B",
+              "text": "5 m"
+            },
+            {
+              "id": "C",
+              "text": "6.25 m"
+            },
+            {
+              "id": "D",
+              "text": "4 m"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "L = L₀/γ = 5/1.25 = 4 m.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC016",
+          "question": "If the relative speed is very small compared with c, length contraction is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Maximum"
+            },
+            {
+              "id": "B",
+              "text": "Greater than the proper length"
+            },
+            {
+              "id": "C",
+              "text": "Infinite"
+            },
+            {
+              "id": "D",
+              "text": "Negligible"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "At low speeds the contraction factor is very close to one.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC017",
+          "question": "Which statement is correct about length contraction?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It occurs only for stationary objects"
+            },
+            {
+              "id": "B",
+              "text": "It is measured by an observer relative to whom the object is moving"
+            },
+            {
+              "id": "C",
+              "text": "The object must physically compress in its own rest frame"
+            },
+            {
+              "id": "D",
+              "text": "It changes the object's proper length"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Length contraction is a frame-dependent measurement, not a change in proper length.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC018",
+          "question": "A rod has proper length 20 m and is measured as 16 m. What is γ?",
+          "options": [
+            {
+              "id": "A",
+              "text": "1.25"
+            },
+            {
+              "id": "B",
+              "text": "1.5"
+            },
+            {
+              "id": "C",
+              "text": "2.0"
+            },
+            {
+              "id": "D",
+              "text": "0.8"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "γ = L₀/L = 20/16 = 1.25.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC019",
+          "question": "If the length-contraction factor is 0.6 and proper length is 15 m, measured length is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "15.6 m"
+            },
+            {
+              "id": "B",
+              "text": "6 m"
+            },
+            {
+              "id": "C",
+              "text": "25 m"
+            },
+            {
+              "id": "D",
+              "text": "9 m"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "L = 0.6 × 15 = 9 m.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC020",
+          "question": "Which value of v gives no length contraction?",
+          "options": [
+            {
+              "id": "A",
+              "text": "v = 0.9c"
+            },
+            {
+              "id": "B",
+              "text": "v = 0"
+            },
+            {
+              "id": "C",
+              "text": "v approaching c"
+            },
+            {
+              "id": "D",
+              "text": "v = 0.5c"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "At zero relative speed, the contraction factor equals one.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC021",
+          "question": "Length contraction and time dilation are both effects described by:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Fluid mechanics"
+            },
+            {
+              "id": "B",
+              "text": "Thermodynamics"
+            },
+            {
+              "id": "C",
+              "text": "Geometrical optics"
+            },
+            {
+              "id": "D",
+              "text": "Special relativity"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Both effects follow from the Lorentz transformations in special relativity.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC022",
+          "question": "What is the range of the contraction factor √(1 − v²/c²) for 0 ≤ v < c?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Exactly zero for all speeds"
+            },
+            {
+              "id": "B",
+              "text": "Always negative"
+            },
+            {
+              "id": "C",
+              "text": "Greater than 0 and not greater than 1"
+            },
+            {
+              "id": "D",
+              "text": "Always greater than 1"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "For subluminal speeds, the square-root factor is positive and at most one.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC023",
+          "question": "If a spaceship's proper length is 100 m and γ = 5, its measured length is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "100 m"
+            },
+            {
+              "id": "B",
+              "text": "105 m"
+            },
+            {
+              "id": "C",
+              "text": "20 m"
+            },
+            {
+              "id": "D",
+              "text": "500 m"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "L = 100/5 = 20 m.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC024",
+          "question": "If a moving object is observed to have the same length as its proper length, the relative speed is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Always 10 m/s"
+            },
+            {
+              "id": "B",
+              "text": "Zero"
+            },
+            {
+              "id": "C",
+              "text": "Greater than c"
+            },
+            {
+              "id": "D",
+              "text": "Equal to c"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "No contraction occurs when there is no relative motion.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC025",
+          "question": "Which length is greater for an object moving relative to an observer?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Contracted length"
+            },
+            {
+              "id": "B",
+              "text": "Neither can be measured"
+            },
+            {
+              "id": "C",
+              "text": "Both are always zero"
+            },
+            {
+              "id": "D",
+              "text": "Proper length"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "The proper length is at least as large as the length measured in a frame where the object moves.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC026",
+          "question": "The Lorentz factor for length contraction is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "γ = √(1 − v²/c²)"
+            },
+            {
+              "id": "B",
+              "text": "γ = 1/√(1 − v²/c²)"
+            },
+            {
+              "id": "C",
+              "text": "γ = mv"
+            },
+            {
+              "id": "D",
+              "text": "γ = v/c²"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "The same Lorentz factor is used in time dilation and length contraction.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "LC027",
+          "question": "A 30 m train has γ = 1.5 relative to an observer. What length does the observer measure?",
+          "options": [
+            {
+              "id": "A",
+              "text": "30 m"
+            },
+            {
+              "id": "B",
+              "text": "45 m"
+            },
+            {
+              "id": "C",
+              "text": "20 m"
+            },
+            {
+              "id": "D",
+              "text": "15 m"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "L = L₀/γ = 30/1.5 = 20 m.",
+          "source": "Newly authored PHY101 practice question"
+        }
+      ]
+    },
+    {
+      "id": "scalars_vectors",
+      "name": "Scalar and Vector Quantities",
+      "questions": [
+        {
+          "id": "SV001",
+          "question": "Which group contains only scalar quantities?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Speed, distance and energy"
+            },
+            {
+              "id": "B",
+              "text": "Velocity, displacement and force"
+            },
+            {
+              "id": "C",
+              "text": "Acceleration, force and momentum"
+            },
+            {
+              "id": "D",
+              "text": "Electric field, velocity and displacement"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Scalars have magnitude only. Speed, distance and energy do not have direction.",
+          "source": "PHY101 CA Complied Questions (Edward cares), question 61 (adapted)"
+        },
+        {
+          "id": "SV002",
+          "question": "Which of the following is a vector quantity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mass"
+            },
+            {
+              "id": "B",
+              "text": "Temperature"
+            },
+            {
+              "id": "C",
+              "text": "Velocity"
+            },
+            {
+              "id": "D",
+              "text": "Time"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Velocity has both magnitude and direction, so it is a vector quantity.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, question 18 (adapted)"
+        },
+        {
+          "id": "SV003",
+          "question": "Given A = 2i − 3j + 7k and B = 5i + j + 2k, find A + B.",
+          "options": [
+            {
+              "id": "A",
+              "text": "7i − 2j + 9k"
+            },
+            {
+              "id": "B",
+              "text": "7i − 4j + 10k"
+            },
+            {
+              "id": "C",
+              "text": "6i − 3j + 8k"
+            },
+            {
+              "id": "D",
+              "text": "6i − 2j + 9k"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Add corresponding components: (2 + 5)i + (−3 + 1)j + (7 + 2)k = 7i − 2j + 9k.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, question 52"
+        },
+        {
+          "id": "SV004",
+          "question": "A car's velocity is (4i + 3j) m/s. What is the magnitude of its velocity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "3 m/s"
+            },
+            {
+              "id": "B",
+              "text": "4 m/s"
+            },
+            {
+              "id": "C",
+              "text": "5 m/s"
+            },
+            {
+              "id": "D",
+              "text": "7 m/s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "The magnitude is √(4² + 3²) = √25 = 5 m/s.",
+          "source": "Supplementary question"
+        },
+        {
+          "id": "SV005",
+          "question": "Which quantity has magnitude and direction?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mass"
+            },
+            {
+              "id": "B",
+              "text": "Distance"
+            },
+            {
+              "id": "C",
+              "text": "Temperature"
+            },
+            {
+              "id": "D",
+              "text": "Displacement"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Displacement is a vector because it has magnitude and direction.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV006",
+          "question": "Which quantity is scalar?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Momentum"
+            },
+            {
+              "id": "B",
+              "text": "Acceleration"
+            },
+            {
+              "id": "C",
+              "text": "Force"
+            },
+            {
+              "id": "D",
+              "text": "Work"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Work is a scalar; force, acceleration and momentum are vectors.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV007",
+          "question": "Which of these is a vector quantity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Pressure"
+            },
+            {
+              "id": "B",
+              "text": "Electric field"
+            },
+            {
+              "id": "C",
+              "text": "Energy"
+            },
+            {
+              "id": "D",
+              "text": "Electric charge"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Electric field has magnitude and direction.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV008",
+          "question": "Which pair contains two vector quantities?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mass and time"
+            },
+            {
+              "id": "B",
+              "text": "Energy and power"
+            },
+            {
+              "id": "C",
+              "text": "Speed and distance"
+            },
+            {
+              "id": "D",
+              "text": "Velocity and force"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Velocity and force both have magnitude and direction.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV009",
+          "question": "Which pair contains only scalar quantities?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Momentum and weight"
+            },
+            {
+              "id": "B",
+              "text": "Displacement and acceleration"
+            },
+            {
+              "id": "C",
+              "text": "Force and velocity"
+            },
+            {
+              "id": "D",
+              "text": "Mass and temperature"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Mass and temperature have magnitude only.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV010",
+          "question": "The magnitude of vector 3i + 4j is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "1"
+            },
+            {
+              "id": "B",
+              "text": "12"
+            },
+            {
+              "id": "C",
+              "text": "5"
+            },
+            {
+              "id": "D",
+              "text": "7"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Magnitude = √(3² + 4²) = 5.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV011",
+          "question": "The magnitude of vector 5i + 12j is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "7"
+            },
+            {
+              "id": "B",
+              "text": "17"
+            },
+            {
+              "id": "C",
+              "text": "13"
+            },
+            {
+              "id": "D",
+              "text": "60"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Magnitude = √(25 + 144) = √169 = 13.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV012",
+          "question": "If A = 3i + 2j and B = i − j, find A + B.",
+          "options": [
+            {
+              "id": "A",
+              "text": "4i − j"
+            },
+            {
+              "id": "B",
+              "text": "2i + 3j"
+            },
+            {
+              "id": "C",
+              "text": "3i + j"
+            },
+            {
+              "id": "D",
+              "text": "4i + j"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Add components: (3 + 1)i + (2 − 1)j = 4i + j.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV013",
+          "question": "If A = 6i + 5j and B = 2i + 3j, find A − B.",
+          "options": [
+            {
+              "id": "A",
+              "text": "4i + 8j"
+            },
+            {
+              "id": "B",
+              "text": "8i + 8j"
+            },
+            {
+              "id": "C",
+              "text": "4i + 2j"
+            },
+            {
+              "id": "D",
+              "text": "2i + 2j"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Subtract corresponding components: (6 − 2)i + (5 − 3)j = 4i + 2j.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV014",
+          "question": "The dot product of two perpendicular vectors is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Their product of magnitudes"
+            },
+            {
+              "id": "B",
+              "text": "Infinite"
+            },
+            {
+              "id": "C",
+              "text": "Zero"
+            },
+            {
+              "id": "D",
+              "text": "One"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "A · B = |A||B|cos 90° = 0.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV015",
+          "question": "The dot product of vectors A and B is given by:",
+          "options": [
+            {
+              "id": "A",
+              "text": "A × B"
+            },
+            {
+              "id": "B",
+              "text": "|A||B| cos θ"
+            },
+            {
+              "id": "C",
+              "text": "A + B"
+            },
+            {
+              "id": "D",
+              "text": "|A||B| sin θ"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "The scalar product is A · B = |A||B|cos θ.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV016",
+          "question": "The magnitude of the cross product is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "|A||B| sin θ"
+            },
+            {
+              "id": "B",
+              "text": "A + B"
+            },
+            {
+              "id": "C",
+              "text": "|A||B| cos θ"
+            },
+            {
+              "id": "D",
+              "text": "A · B"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "The magnitude of A × B is |A||B|sin θ.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV017",
+          "question": "The cross product of two parallel vectors is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "One"
+            },
+            {
+              "id": "B",
+              "text": "Zero"
+            },
+            {
+              "id": "C",
+              "text": "Negative one"
+            },
+            {
+              "id": "D",
+              "text": "Maximum"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "For parallel vectors θ = 0°, so sin θ = 0.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV018",
+          "question": "A unit vector has magnitude:",
+          "options": [
+            {
+              "id": "A",
+              "text": "2"
+            },
+            {
+              "id": "B",
+              "text": "1"
+            },
+            {
+              "id": "C",
+              "text": "10"
+            },
+            {
+              "id": "D",
+              "text": "0"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "A unit vector is defined to have magnitude one.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV019",
+          "question": "A vector multiplied by a negative scalar points in:",
+          "options": [
+            {
+              "id": "A",
+              "text": "The opposite direction"
+            },
+            {
+              "id": "B",
+              "text": "No direction"
+            },
+            {
+              "id": "C",
+              "text": "A perpendicular direction"
+            },
+            {
+              "id": "D",
+              "text": "The same direction"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "A negative scalar reverses the vector's direction.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV020",
+          "question": "If a vector has components 6i and 8j, its magnitude is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "2"
+            },
+            {
+              "id": "B",
+              "text": "48"
+            },
+            {
+              "id": "C",
+              "text": "14"
+            },
+            {
+              "id": "D",
+              "text": "10"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "√(6² + 8²) = √100 = 10.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV021",
+          "question": "Two vectors of magnitudes 3 and 4 act at right angles. Their resultant magnitude is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "5"
+            },
+            {
+              "id": "B",
+              "text": "7"
+            },
+            {
+              "id": "C",
+              "text": "12"
+            },
+            {
+              "id": "D",
+              "text": "1"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "For perpendicular vectors, R = √(3² + 4²) = 5.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV022",
+          "question": "Which quantity is a scalar despite being associated with motion?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Speed"
+            },
+            {
+              "id": "B",
+              "text": "Velocity"
+            },
+            {
+              "id": "C",
+              "text": "Acceleration"
+            },
+            {
+              "id": "D",
+              "text": "Displacement"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Speed gives the magnitude of velocity without direction.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV023",
+          "question": "Which quantity is a vector associated with the rate of change of velocity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Temperature"
+            },
+            {
+              "id": "B",
+              "text": "Energy"
+            },
+            {
+              "id": "C",
+              "text": "Distance"
+            },
+            {
+              "id": "D",
+              "text": "Acceleration"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Acceleration is the rate of change of velocity and has direction.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV024",
+          "question": "A vector has components 0i + 7j. Its magnitude is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "0"
+            },
+            {
+              "id": "B",
+              "text": "14"
+            },
+            {
+              "id": "C",
+              "text": "49"
+            },
+            {
+              "id": "D",
+              "text": "7"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "The magnitude is √(0² + 7²) = 7.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV025",
+          "question": "If A = 2i + 3j and B = 4i + j, then A · B equals:",
+          "options": [
+            {
+              "id": "A",
+              "text": "5"
+            },
+            {
+              "id": "B",
+              "text": "11"
+            },
+            {
+              "id": "C",
+              "text": "8"
+            },
+            {
+              "id": "D",
+              "text": "14"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "A · B = (2)(4) + (3)(1) = 11.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV026",
+          "question": "If two equal vectors point in opposite directions, their resultant is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "One vector's magnitude"
+            },
+            {
+              "id": "B",
+              "text": "Twice either vector"
+            },
+            {
+              "id": "C",
+              "text": "Zero"
+            },
+            {
+              "id": "D",
+              "text": "Perpendicular to both"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Equal and opposite vectors cancel when added.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV027",
+          "question": "Which of the following is not a vector?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Force"
+            },
+            {
+              "id": "B",
+              "text": "Velocity"
+            },
+            {
+              "id": "C",
+              "text": "Momentum"
+            },
+            {
+              "id": "D",
+              "text": "Energy"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Energy has magnitude only and is a scalar.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "SV028",
+          "question": "A displacement of 3 m east followed by 4 m north has resultant magnitude:",
+          "options": [
+            {
+              "id": "A",
+              "text": "1 m"
+            },
+            {
+              "id": "B",
+              "text": "7 m"
+            },
+            {
+              "id": "C",
+              "text": "5 m"
+            },
+            {
+              "id": "D",
+              "text": "12 m"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "The displacements are perpendicular, so resultant = √(3² + 4²) = 5 m.",
+          "source": "Newly authored PHY101 practice question"
+        }
+      ]
+    },
+    {
+      "id": "units_dimensions",
+      "name": "Units and Dimensions",
+      "questions": [
+        {
+          "id": "UD001",
+          "question": "What is the dimensional formula of pressure?",
+          "options": [
+            {
+              "id": "A",
+              "text": "ML⁻¹T⁻²"
+            },
+            {
+              "id": "B",
+              "text": "MLT⁻²"
+            },
+            {
+              "id": "C",
+              "text": "ML⁻¹T⁻¹"
+            },
+            {
+              "id": "D",
+              "text": "M²L⁻²T⁻¹"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Pressure = force/area. Force has dimension MLT⁻² and area has dimension L², giving ML⁻¹T⁻².",
+          "source": "PHY101 CA Complied Questions (Edward cares), question 72"
+        },
+        {
+          "id": "UD002",
+          "question": "What is the dimensional formula of density?",
+          "options": [
+            {
+              "id": "A",
+              "text": "ML⁻³"
+            },
+            {
+              "id": "B",
+              "text": "ML³T⁻²"
+            },
+            {
+              "id": "C",
+              "text": "ML⁻¹T⁻³"
+            },
+            {
+              "id": "D",
+              "text": "M⁻¹L³T⁻²"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Density = mass/volume. Since volume has dimension L³, density has dimension ML⁻³.",
+          "source": "PHY101 CA Complied Questions (Edward cares), question 2"
+        },
+        {
+          "id": "UD003",
+          "question": "What is the SI unit of pressure?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Newton"
+            },
+            {
+              "id": "B",
+              "text": "Pascal"
+            },
+            {
+              "id": "C",
+              "text": "Joule"
+            },
+            {
+              "id": "D",
+              "text": "Watt"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "The SI unit of pressure is the pascal (Pa), equivalent to one newton per square metre.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, question 58"
+        },
+        {
+          "id": "UD004",
+          "question": "What is the dimension of wavelength?",
+          "options": [
+            {
+              "id": "A",
+              "text": "T"
+            },
+            {
+              "id": "B",
+              "text": "M"
+            },
+            {
+              "id": "C",
+              "text": "L"
+            },
+            {
+              "id": "D",
+              "text": "ML⁻¹"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Wavelength is a length, so its dimension is L.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, question 57"
+        },
+        {
+          "id": "UD005",
+          "question": "What is the dimensional formula of velocity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "LT⁻²"
+            },
+            {
+              "id": "B",
+              "text": "MLT⁻¹"
+            },
+            {
+              "id": "C",
+              "text": "LT⁻¹"
+            },
+            {
+              "id": "D",
+              "text": "ML⁻¹T⁻²"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Velocity = displacement/time, so its dimension is LT⁻¹.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD006",
+          "question": "What is the dimensional formula of acceleration?",
+          "options": [
+            {
+              "id": "A",
+              "text": "LT⁻²"
+            },
+            {
+              "id": "B",
+              "text": "LT⁻¹"
+            },
+            {
+              "id": "C",
+              "text": "MLT⁻²"
+            },
+            {
+              "id": "D",
+              "text": "ML⁻¹T⁻²"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Acceleration = velocity/time = LT⁻².",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD007",
+          "question": "What is the dimensional formula of force?",
+          "options": [
+            {
+              "id": "A",
+              "text": "LT⁻²"
+            },
+            {
+              "id": "B",
+              "text": "MLT⁻²"
+            },
+            {
+              "id": "C",
+              "text": "ML⁻¹T⁻²"
+            },
+            {
+              "id": "D",
+              "text": "ML²T⁻²"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "From F = ma, dimensions are M × LT⁻² = MLT⁻².",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD008",
+          "question": "What is the dimensional formula of work?",
+          "options": [
+            {
+              "id": "A",
+              "text": "ML²T⁻¹"
+            },
+            {
+              "id": "B",
+              "text": "ML²T⁻²"
+            },
+            {
+              "id": "C",
+              "text": "MLT⁻²"
+            },
+            {
+              "id": "D",
+              "text": "ML⁻¹T⁻²"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Work = force × distance, giving MLT⁻² × L = ML²T⁻².",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD009",
+          "question": "What is the dimensional formula of power?",
+          "options": [
+            {
+              "id": "A",
+              "text": "ML²T⁻³"
+            },
+            {
+              "id": "B",
+              "text": "ML⁻¹T⁻²"
+            },
+            {
+              "id": "C",
+              "text": "MLT⁻³"
+            },
+            {
+              "id": "D",
+              "text": "ML²T⁻²"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Power = work/time, so its dimension is ML²T⁻³.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD010",
+          "question": "What is the dimensional formula of momentum?",
+          "options": [
+            {
+              "id": "A",
+              "text": "LT⁻¹"
+            },
+            {
+              "id": "B",
+              "text": "MLT⁻²"
+            },
+            {
+              "id": "C",
+              "text": "MLT⁻¹"
+            },
+            {
+              "id": "D",
+              "text": "ML²T⁻²"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Momentum = mass × velocity = MLT⁻¹.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD011",
+          "question": "What is the dimensional formula of impulse?",
+          "options": [
+            {
+              "id": "A",
+              "text": "MLT⁻²"
+            },
+            {
+              "id": "B",
+              "text": "ML²T⁻²"
+            },
+            {
+              "id": "C",
+              "text": "MT⁻¹"
+            },
+            {
+              "id": "D",
+              "text": "MLT⁻¹"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Impulse equals change in momentum, so it has dimension MLT⁻¹.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD012",
+          "question": "What is the dimensional formula of energy?",
+          "options": [
+            {
+              "id": "A",
+              "text": "ML⁻¹T⁻²"
+            },
+            {
+              "id": "B",
+              "text": "MLT⁻²"
+            },
+            {
+              "id": "C",
+              "text": "ML²T⁻³"
+            },
+            {
+              "id": "D",
+              "text": "ML²T⁻²"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Energy has the same dimensions as work: ML²T⁻².",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD013",
+          "question": "What is the dimensional formula of frequency?",
+          "options": [
+            {
+              "id": "A",
+              "text": "T⁻¹"
+            },
+            {
+              "id": "B",
+              "text": "MT⁻²"
+            },
+            {
+              "id": "C",
+              "text": "T"
+            },
+            {
+              "id": "D",
+              "text": "LT⁻¹"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Frequency is the number of cycles per unit time.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD014",
+          "question": "What is the dimensional formula of area?",
+          "options": [
+            {
+              "id": "A",
+              "text": "ML²"
+            },
+            {
+              "id": "B",
+              "text": "L"
+            },
+            {
+              "id": "C",
+              "text": "L²"
+            },
+            {
+              "id": "D",
+              "text": "L³"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Area is length multiplied by length.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD015",
+          "question": "What is the dimensional formula of volume?",
+          "options": [
+            {
+              "id": "A",
+              "text": "L²"
+            },
+            {
+              "id": "B",
+              "text": "L"
+            },
+            {
+              "id": "C",
+              "text": "L³"
+            },
+            {
+              "id": "D",
+              "text": "ML³"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Volume is length cubed.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD016",
+          "question": "What is the SI unit of force?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Joule"
+            },
+            {
+              "id": "B",
+              "text": "Newton"
+            },
+            {
+              "id": "C",
+              "text": "Watt"
+            },
+            {
+              "id": "D",
+              "text": "Pascal"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Force is measured in newtons (N).",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD017",
+          "question": "What is the SI unit of energy?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Pascal"
+            },
+            {
+              "id": "B",
+              "text": "Newton"
+            },
+            {
+              "id": "C",
+              "text": "Joule"
+            },
+            {
+              "id": "D",
+              "text": "Ampere"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Energy and work are measured in joules (J).",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD018",
+          "question": "What is the SI unit of power?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Joule"
+            },
+            {
+              "id": "B",
+              "text": "Coulomb"
+            },
+            {
+              "id": "C",
+              "text": "Newton"
+            },
+            {
+              "id": "D",
+              "text": "Watt"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Power is measured in watts (W), equal to joules per second.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD019",
+          "question": "Which of the following is an SI base quantity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Electric current"
+            },
+            {
+              "id": "B",
+              "text": "Pressure"
+            },
+            {
+              "id": "C",
+              "text": "Force"
+            },
+            {
+              "id": "D",
+              "text": "Energy"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Electric current is an SI base quantity; force, pressure and energy are derived quantities.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD020",
+          "question": "Which of these is a derived SI unit?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Metre"
+            },
+            {
+              "id": "B",
+              "text": "Second"
+            },
+            {
+              "id": "C",
+              "text": "Pascal"
+            },
+            {
+              "id": "D",
+              "text": "Kilogram"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "The pascal is derived from newton per square metre.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD021",
+          "question": "The prefix kilo represents:",
+          "options": [
+            {
+              "id": "A",
+              "text": "10³"
+            },
+            {
+              "id": "B",
+              "text": "10⁶"
+            },
+            {
+              "id": "C",
+              "text": "10⁻³"
+            },
+            {
+              "id": "D",
+              "text": "10²"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "The SI prefix kilo means one thousand, or 10³.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD022",
+          "question": "The prefix milli represents:",
+          "options": [
+            {
+              "id": "A",
+              "text": "10³"
+            },
+            {
+              "id": "B",
+              "text": "10⁻²"
+            },
+            {
+              "id": "C",
+              "text": "10⁻³"
+            },
+            {
+              "id": "D",
+              "text": "10⁻⁶"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "The prefix milli means one-thousandth.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD023",
+          "question": "Dimensional analysis can be used to check:",
+          "options": [
+            {
+              "id": "A",
+              "text": "The exact numerical value of every constant"
+            },
+            {
+              "id": "B",
+              "text": "Dimensional consistency of equations"
+            },
+            {
+              "id": "C",
+              "text": "The direction of every force"
+            },
+            {
+              "id": "D",
+              "text": "The colour of an object"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "An equation must have matching dimensions on both sides.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD024",
+          "question": "Which quantity is dimensionless?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Velocity"
+            },
+            {
+              "id": "B",
+              "text": "Force"
+            },
+            {
+              "id": "C",
+              "text": "Pressure"
+            },
+            {
+              "id": "D",
+              "text": "Strain"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Strain is a ratio of two lengths and therefore has no dimensions.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD025",
+          "question": "The SI unit of density is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "m/s²"
+            },
+            {
+              "id": "B",
+              "text": "kg/m³"
+            },
+            {
+              "id": "C",
+              "text": "N/m²"
+            },
+            {
+              "id": "D",
+              "text": "kg m/s"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Density is mass per unit volume.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD026",
+          "question": "The SI unit of acceleration is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "m/s"
+            },
+            {
+              "id": "B",
+              "text": "m/s²"
+            },
+            {
+              "id": "C",
+              "text": "N m"
+            },
+            {
+              "id": "D",
+              "text": "kg m/s"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Acceleration is the change in velocity per second.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD027",
+          "question": "What is the dimensional formula of surface tension?",
+          "options": [
+            {
+              "id": "A",
+              "text": "MLT⁻²"
+            },
+            {
+              "id": "B",
+              "text": "ML⁻¹T⁻²"
+            },
+            {
+              "id": "C",
+              "text": "ML²T⁻²"
+            },
+            {
+              "id": "D",
+              "text": "MT⁻²"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Surface tension = force/length = (MLT⁻²)/L = MT⁻².",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "UD028",
+          "question": "Which pair has the same dimensions?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Force and pressure"
+            },
+            {
+              "id": "B",
+              "text": "Velocity and acceleration"
+            },
+            {
+              "id": "C",
+              "text": "Power and momentum"
+            },
+            {
+              "id": "D",
+              "text": "Work and energy"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Work and energy are both measured in joules and have dimensions ML²T⁻².",
+          "source": "Newly authored PHY101 practice question"
+        }
+      ]
+    },
+    {
+      "id": "circular_rotational_motion",
+      "name": "Circular and Rotational Motion",
+      "questions": [
+        {
+          "id": "CR001",
+          "question": "What is the SI unit of angular velocity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "m/s"
+            },
+            {
+              "id": "B",
+              "text": "rad/s"
+            },
+            {
+              "id": "C",
+              "text": "N"
+            },
+            {
+              "id": "D",
+              "text": "kg m/s"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Angular velocity is angular displacement per unit time. Its SI unit is radians per second.",
+          "source": "Supplementary question"
+        },
+        {
+          "id": "CR002",
+          "question": "What does moment of inertia measure?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Resistance to changes in rotational motion"
+            },
+            {
+              "id": "B",
+              "text": "The rate of linear displacement"
+            },
+            {
+              "id": "C",
+              "text": "The gravitational force on a body"
+            },
+            {
+              "id": "D",
+              "text": "The amount of heat in a body"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Moment of inertia describes how strongly a body's mass distribution resists angular acceleration about a specified axis.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, repeated question on moment of inertia (adapted)"
+        },
+        {
+          "id": "CR003",
+          "question": "An object has moment of inertia 2 kg m² and angular speed 3 rad/s. What is its rotational kinetic energy?",
+          "options": [
+            {
+              "id": "A",
+              "text": "3 J"
+            },
+            {
+              "id": "B",
+              "text": "6 J"
+            },
+            {
+              "id": "C",
+              "text": "9 J"
+            },
+            {
+              "id": "D",
+              "text": "18 J"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Rotational kinetic energy is (1/2)Iω² = (1/2)(2)(3²) = 9 J.",
+          "source": "Supplementary question based on the rotational kinetic energy topic in PHY101 PRACTICE CBT QUESTIONS"
+        },
+        {
+          "id": "CR004",
+          "question": "What is the SI unit of angular displacement?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Metre"
+            },
+            {
+              "id": "B",
+              "text": "Second"
+            },
+            {
+              "id": "C",
+              "text": "Radian"
+            },
+            {
+              "id": "D",
+              "text": "Newton"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Angular displacement is measured in radians.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR005",
+          "question": "What is the relation between linear speed v and angular speed ω?",
+          "options": [
+            {
+              "id": "A",
+              "text": "v = rω"
+            },
+            {
+              "id": "B",
+              "text": "v = ω/r"
+            },
+            {
+              "id": "C",
+              "text": "v = r/ω"
+            },
+            {
+              "id": "D",
+              "text": "v = r²ω"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "For circular motion, tangential speed equals radius multiplied by angular speed.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR006",
+          "question": "What is the centripetal acceleration of an object moving in a circle?",
+          "options": [
+            {
+              "id": "A",
+              "text": "a = v/r²"
+            },
+            {
+              "id": "B",
+              "text": "a = r/v²"
+            },
+            {
+              "id": "C",
+              "text": "a = v²/r"
+            },
+            {
+              "id": "D",
+              "text": "a = vr"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Centripetal acceleration is directed toward the centre and has magnitude v²/r.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR007",
+          "question": "What is the direction of centripetal acceleration?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Towards the centre of the circle"
+            },
+            {
+              "id": "B",
+              "text": "Along the tangent"
+            },
+            {
+              "id": "C",
+              "text": "Vertically upward always"
+            },
+            {
+              "id": "D",
+              "text": "Away from the centre"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Centripetal acceleration continually changes the direction of velocity and points inward.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR008",
+          "question": "What is the period of circular motion?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Number of revolutions per second"
+            },
+            {
+              "id": "B",
+              "text": "Distance around the circle"
+            },
+            {
+              "id": "C",
+              "text": "Time taken for one complete revolution"
+            },
+            {
+              "id": "D",
+              "text": "Angular speed per unit radius"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "The period is the time for one full cycle or revolution.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR009",
+          "question": "Frequency is the number of complete revolutions per:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kilogram"
+            },
+            {
+              "id": "B",
+              "text": "Minute only"
+            },
+            {
+              "id": "C",
+              "text": "Second"
+            },
+            {
+              "id": "D",
+              "text": "Metre"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Frequency is cycles per second and is measured in hertz.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR010",
+          "question": "The relationship between period T and frequency f is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "f = T/2"
+            },
+            {
+              "id": "B",
+              "text": "f = 1/T"
+            },
+            {
+              "id": "C",
+              "text": "f = 2T"
+            },
+            {
+              "id": "D",
+              "text": "f = T²"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Frequency and period are reciprocals.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR011",
+          "question": "A body makes 10 revolutions in 5 s. What is its frequency?",
+          "options": [
+            {
+              "id": "A",
+              "text": "10 Hz"
+            },
+            {
+              "id": "B",
+              "text": "0.5 Hz"
+            },
+            {
+              "id": "C",
+              "text": "5 Hz"
+            },
+            {
+              "id": "D",
+              "text": "2 Hz"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "f = number of revolutions/time = 10/5 = 2 Hz.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR012",
+          "question": "A wheel rotates at 2 revolutions per second. What is its angular speed?",
+          "options": [
+            {
+              "id": "A",
+              "text": "π rad/s"
+            },
+            {
+              "id": "B",
+              "text": "4π rad/s"
+            },
+            {
+              "id": "C",
+              "text": "8π rad/s"
+            },
+            {
+              "id": "D",
+              "text": "2π rad/s"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "ω = 2πf = 2π × 2 = 4π rad/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR013",
+          "question": "What is the centripetal force for mass m moving at speed v in radius r?",
+          "options": [
+            {
+              "id": "A",
+              "text": "F = mv²/r"
+            },
+            {
+              "id": "B",
+              "text": "F = mv/r²"
+            },
+            {
+              "id": "C",
+              "text": "F = mr/v²"
+            },
+            {
+              "id": "D",
+              "text": "F = mvr"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Centripetal force is the resultant inward force mv²/r.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR014",
+          "question": "If speed doubles while radius stays constant, centripetal acceleration becomes:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Unchanged"
+            },
+            {
+              "id": "B",
+              "text": "Four times as large"
+            },
+            {
+              "id": "C",
+              "text": "Half as large"
+            },
+            {
+              "id": "D",
+              "text": "Twice as large"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Since a = v²/r, doubling v multiplies acceleration by four.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR015",
+          "question": "If radius doubles while speed stays constant, centripetal acceleration becomes:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Unchanged"
+            },
+            {
+              "id": "B",
+              "text": "Twice as large"
+            },
+            {
+              "id": "C",
+              "text": "Half as large"
+            },
+            {
+              "id": "D",
+              "text": "Four times as large"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Since a = v²/r, doubling r halves the acceleration.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR016",
+          "question": "What is torque also called?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Moment of a force"
+            },
+            {
+              "id": "B",
+              "text": "Linear momentum"
+            },
+            {
+              "id": "C",
+              "text": "Pressure"
+            },
+            {
+              "id": "D",
+              "text": "Impulse"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Torque is the turning effect or moment of a force about an axis.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR017",
+          "question": "The SI unit of torque is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "kg/m³"
+            },
+            {
+              "id": "B",
+              "text": "N/m"
+            },
+            {
+              "id": "C",
+              "text": "N m"
+            },
+            {
+              "id": "D",
+              "text": "J/s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Torque equals force multiplied by perpendicular distance, giving newton metre.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR018",
+          "question": "Torque is greatest when the angle between the force and the position vector is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "90°"
+            },
+            {
+              "id": "B",
+              "text": "180°"
+            },
+            {
+              "id": "C",
+              "text": "0°"
+            },
+            {
+              "id": "D",
+              "text": "30°"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Torque magnitude is τ = rF sin θ, which is maximum when sin θ = 1.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR019",
+          "question": "What is the rotational form of Newton's second law for a rigid body about a fixed axis?",
+          "options": [
+            {
+              "id": "A",
+              "text": "P = Fv"
+            },
+            {
+              "id": "B",
+              "text": "τ = Iα"
+            },
+            {
+              "id": "C",
+              "text": "τ = Iω"
+            },
+            {
+              "id": "D",
+              "text": "F = mv"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Net torque equals moment of inertia multiplied by angular acceleration.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR020",
+          "question": "What is angular acceleration?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Angular displacement per unit distance"
+            },
+            {
+              "id": "B",
+              "text": "Force per unit area"
+            },
+            {
+              "id": "C",
+              "text": "Rate of change of mass"
+            },
+            {
+              "id": "D",
+              "text": "Rate of change of angular velocity"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Angular acceleration is the change in angular velocity per unit time.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR021",
+          "question": "What is the SI unit of angular acceleration?",
+          "options": [
+            {
+              "id": "A",
+              "text": "m/s²"
+            },
+            {
+              "id": "B",
+              "text": "rad/s"
+            },
+            {
+              "id": "C",
+              "text": "rad/s²"
+            },
+            {
+              "id": "D",
+              "text": "N m"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Angular acceleration is measured in radians per second squared.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR022",
+          "question": "The rotational kinetic energy of a rigid body is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "½Iω²"
+            },
+            {
+              "id": "B",
+              "text": "½mv² only"
+            },
+            {
+              "id": "C",
+              "text": "Iα"
+            },
+            {
+              "id": "D",
+              "text": "Iω"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Rotational kinetic energy is one-half the moment of inertia times angular speed squared.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR023",
+          "question": "A wheel has angular speed 5 rad/s and radius 2 m. Its rim speed is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "25 m/s"
+            },
+            {
+              "id": "B",
+              "text": "7 m/s"
+            },
+            {
+              "id": "C",
+              "text": "10 m/s"
+            },
+            {
+              "id": "D",
+              "text": "2.5 m/s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "v = rω = 2 × 5 = 10 m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR024",
+          "question": "A body completes one revolution in 4 s. Its frequency is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "8 Hz"
+            },
+            {
+              "id": "B",
+              "text": "4 Hz"
+            },
+            {
+              "id": "C",
+              "text": "2 Hz"
+            },
+            {
+              "id": "D",
+              "text": "0.25 Hz"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "f = 1/T = 1/4 = 0.25 Hz.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR025",
+          "question": "A 2 kg body moves at 4 m/s in a circle of radius 2 m. Its centripetal force is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "8 N"
+            },
+            {
+              "id": "B",
+              "text": "32 N"
+            },
+            {
+              "id": "C",
+              "text": "4 N"
+            },
+            {
+              "id": "D",
+              "text": "16 N"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "F = mv²/r = 2 × 16/2 = 16 N.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR026",
+          "question": "If a force of 10 N acts perpendicularly at 0.5 m from a pivot, torque is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "5 N m"
+            },
+            {
+              "id": "B",
+              "text": "20 N m"
+            },
+            {
+              "id": "C",
+              "text": "10 N m"
+            },
+            {
+              "id": "D",
+              "text": "0.5 N m"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "τ = rF = 0.5 × 10 = 5 N m.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "CR027",
+          "question": "The moment of inertia of a body depends on:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Only its linear speed"
+            },
+            {
+              "id": "B",
+              "text": "Only its temperature"
+            },
+            {
+              "id": "C",
+              "text": "Only its colour"
+            },
+            {
+              "id": "D",
+              "text": "Mass distribution about the axis"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Moment of inertia depends on how mass is distributed relative to the chosen axis.",
+          "source": "Newly authored PHY101 practice question"
+        }
+      ]
+    },
+    {
+      "id": "projectile_motion",
+      "name": "Projectile Motion",
+      "questions": [
+        {
+          "id": "PM001",
+          "question": "Ignoring air resistance, at what point in the flight of a projectile launched at an angle is its speed least?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Immediately after launch"
+            },
+            {
+              "id": "B",
+              "text": "At maximum height"
+            },
+            {
+              "id": "C",
+              "text": "Immediately before landing"
+            },
+            {
+              "id": "D",
+              "text": "Its speed is constant throughout"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "At maximum height, the vertical component of velocity is zero while the horizontal component remains. The speed is therefore at its minimum.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, repeated projectile question (clarified assumption)"
+        },
+        {
+          "id": "PM002",
+          "question": "At what angle of projection is the horizontal range maximum on level ground, assuming no air resistance?",
+          "options": [
+            {
+              "id": "A",
+              "text": "30°"
+            },
+            {
+              "id": "B",
+              "text": "45°"
+            },
+            {
+              "id": "C",
+              "text": "60°"
+            },
+            {
+              "id": "D",
+              "text": "90°"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "For a projectile landing at its launch height, range is maximum at 45° because the range is proportional to sin(2θ).",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, question 54"
+        },
+        {
+          "id": "PM003",
+          "question": "Which quantity remains constant during ideal projectile motion when air resistance is neglected?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Vertical velocity"
+            },
+            {
+              "id": "B",
+              "text": "Horizontal velocity"
+            },
+            {
+              "id": "C",
+              "text": "Total velocity"
+            },
+            {
+              "id": "D",
+              "text": "Vertical displacement"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "There is no horizontal acceleration in ideal projectile motion, so the horizontal component of velocity remains constant.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, question 40 (adapted)"
+        },
+        {
+          "id": "PM004",
+          "question": "A ball is projected vertically upward at 20 m/s. Taking g = 10 m/s², how long does it take to reach maximum height?",
+          "options": [
+            {
+              "id": "A",
+              "text": "1 s"
+            },
+            {
+              "id": "B",
+              "text": "2 s"
+            },
+            {
+              "id": "C",
+              "text": "3 s"
+            },
+            {
+              "id": "D",
+              "text": "4 s"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "At maximum height final vertical velocity is zero. Using v = u − gt: 0 = 20 − 10t, so t = 2 s.",
+          "source": "PHY101 CA Complied Questions (Edward cares), vertical-motion question (adapted)"
+        },
+        {
+          "id": "PM005",
+          "question": "What is the path followed by an ideal projectile called?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A circle"
+            },
+            {
+              "id": "B",
+              "text": "A hyperbola in every case"
+            },
+            {
+              "id": "C",
+              "text": "A straight vertical line"
+            },
+            {
+              "id": "D",
+              "text": "A parabola"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "With constant downward gravitational acceleration and no air resistance, the trajectory is parabolic.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM006",
+          "question": "In ideal projectile motion, what is the horizontal acceleration?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Zero"
+            },
+            {
+              "id": "B",
+              "text": "−2g"
+            },
+            {
+              "id": "C",
+              "text": "2g"
+            },
+            {
+              "id": "D",
+              "text": "g"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Neglecting air resistance, gravity acts vertically, so horizontal acceleration is zero.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM007",
+          "question": "What is the vertical acceleration of a projectile near Earth's surface?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Zero"
+            },
+            {
+              "id": "B",
+              "text": "Upward with magnitude g"
+            },
+            {
+              "id": "C",
+              "text": "Horizontal with magnitude g"
+            },
+            {
+              "id": "D",
+              "text": "Downward with magnitude g"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Gravity provides a constant downward acceleration near Earth's surface.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM008",
+          "question": "At the highest point of an angled projectile's path, its vertical velocity is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Maximum"
+            },
+            {
+              "id": "B",
+              "text": "Zero"
+            },
+            {
+              "id": "C",
+              "text": "Equal to g"
+            },
+            {
+              "id": "D",
+              "text": "Equal to its initial vertical velocity"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "At maximum height, the vertical component momentarily becomes zero.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM009",
+          "question": "At the highest point of an angled projectile's path, its horizontal velocity is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Zero"
+            },
+            {
+              "id": "B",
+              "text": "Unchanged from its initial horizontal component"
+            },
+            {
+              "id": "C",
+              "text": "Doubled"
+            },
+            {
+              "id": "D",
+              "text": "Equal to g"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "No horizontal acceleration acts in ideal projectile motion.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM010",
+          "question": "The time of flight for a projectile landing at its launch height is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "T = u²/g"
+            },
+            {
+              "id": "B",
+              "text": "T = 2u sinθ/g"
+            },
+            {
+              "id": "C",
+              "text": "T = g/u"
+            },
+            {
+              "id": "D",
+              "text": "T = u cosθ/g"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "The vertical motion is symmetric, giving twice the time to reach maximum height.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM011",
+          "question": "The maximum height of a projectile launched at speed u and angle θ is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "H = ug"
+            },
+            {
+              "id": "B",
+              "text": "H = 2u sinθ/g"
+            },
+            {
+              "id": "C",
+              "text": "H = u²cos²θ/g"
+            },
+            {
+              "id": "D",
+              "text": "H = u²sin²θ/(2g)"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "At the top, vertical velocity is zero; using v² = u_y² − 2gH gives H = u²sin²θ/(2g).",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM012",
+          "question": "The horizontal range for a projectile landing at its launch height is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "R = u²sin(2θ)/g"
+            },
+            {
+              "id": "B",
+              "text": "R = u²cosθ/g"
+            },
+            {
+              "id": "C",
+              "text": "R = 2ug"
+            },
+            {
+              "id": "D",
+              "text": "R = u sinθ/g"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "The range is horizontal speed multiplied by time of flight, yielding u²sin(2θ)/g.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM013",
+          "question": "Two launch angles that produce the same range on level ground are commonly:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Both 90°"
+            },
+            {
+              "id": "B",
+              "text": "Equal angles only"
+            },
+            {
+              "id": "C",
+              "text": "Complementary angles"
+            },
+            {
+              "id": "D",
+              "text": "Angles differing by 90° in all cases"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "For a fixed launch speed, θ and 90° − θ give the same sin(2θ).",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM014",
+          "question": "If a projectile is launched horizontally, its initial vertical velocity is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Equal to g"
+            },
+            {
+              "id": "B",
+              "text": "Zero"
+            },
+            {
+              "id": "C",
+              "text": "Equal to launch speed"
+            },
+            {
+              "id": "D",
+              "text": "Infinite"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "A horizontal launch has no initial vertical component.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM015",
+          "question": "A projectile is launched horizontally from a height. Its horizontal motion is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Circular"
+            },
+            {
+              "id": "B",
+              "text": "Uniform"
+            },
+            {
+              "id": "C",
+              "text": "Uniformly accelerated by g"
+            },
+            {
+              "id": "D",
+              "text": "Always at rest"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "With air resistance neglected, horizontal velocity remains constant.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM016",
+          "question": "A projectile is launched at 20 m/s at 30°. What is its initial vertical velocity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "5 m/s"
+            },
+            {
+              "id": "B",
+              "text": "20 m/s"
+            },
+            {
+              "id": "C",
+              "text": "17.3 m/s"
+            },
+            {
+              "id": "D",
+              "text": "10 m/s"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "u_y = u sinθ = 20 × sin 30° = 10 m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM017",
+          "question": "A projectile is launched at 20 m/s at 60°. What is its initial horizontal velocity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "17.3 m/s"
+            },
+            {
+              "id": "B",
+              "text": "5 m/s"
+            },
+            {
+              "id": "C",
+              "text": "10 m/s"
+            },
+            {
+              "id": "D",
+              "text": "20 m/s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "u_x = u cosθ = 20 × cos 60° = 10 m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM018",
+          "question": "Taking g = 10 m/s², how long does a vertically projected object with initial speed 30 m/s take to reach its highest point?",
+          "options": [
+            {
+              "id": "A",
+              "text": "10 s"
+            },
+            {
+              "id": "B",
+              "text": "5 s"
+            },
+            {
+              "id": "C",
+              "text": "2 s"
+            },
+            {
+              "id": "D",
+              "text": "3 s"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "At the top v = 0, so t = u/g = 30/10 = 3 s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM019",
+          "question": "A projectile has horizontal velocity 12 m/s and vertical velocity 5 m/s at an instant. Its speed is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "60 m/s"
+            },
+            {
+              "id": "B",
+              "text": "17 m/s"
+            },
+            {
+              "id": "C",
+              "text": "13 m/s"
+            },
+            {
+              "id": "D",
+              "text": "7 m/s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Speed = √(12² + 5²) = √169 = 13 m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM020",
+          "question": "Which factor does not affect ideal projectile motion when launch speed and angle are fixed?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Gravitational acceleration"
+            },
+            {
+              "id": "B",
+              "text": "Launch angle"
+            },
+            {
+              "id": "C",
+              "text": "Mass of the projectile"
+            },
+            {
+              "id": "D",
+              "text": "Launch speed"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "In ideal projectile motion, the acceleration is independent of the projectile's mass.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM021",
+          "question": "If a projectile is launched at 90° to the horizontal, its horizontal range on level ground is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Zero"
+            },
+            {
+              "id": "B",
+              "text": "Infinite"
+            },
+            {
+              "id": "C",
+              "text": "Equal to its maximum height"
+            },
+            {
+              "id": "D",
+              "text": "Maximum"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "A vertical launch has no horizontal velocity component.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM022",
+          "question": "For a fixed launch speed on level ground, maximum range occurs at:",
+          "options": [
+            {
+              "id": "A",
+              "text": "30°"
+            },
+            {
+              "id": "B",
+              "text": "45°"
+            },
+            {
+              "id": "C",
+              "text": "90°"
+            },
+            {
+              "id": "D",
+              "text": "60°"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Range is proportional to sin(2θ), which is maximum when 2θ = 90°.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM023",
+          "question": "A projectile's horizontal velocity is 15 m/s and it travels for 4 s. Its horizontal displacement is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "30 m"
+            },
+            {
+              "id": "B",
+              "text": "60 m"
+            },
+            {
+              "id": "C",
+              "text": "75 m"
+            },
+            {
+              "id": "D",
+              "text": "19 m"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Horizontal displacement = velocity × time = 15 × 4 = 60 m.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM024",
+          "question": "A ball is dropped from rest. Ignoring air resistance, its initial vertical velocity is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "0 m/s"
+            },
+            {
+              "id": "B",
+              "text": "Infinite"
+            },
+            {
+              "id": "C",
+              "text": "−9.8 m/s²"
+            },
+            {
+              "id": "D",
+              "text": "9.8 m/s"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "An object released from rest has zero initial velocity.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM025",
+          "question": "A projectile returns to its launch height. Ignoring air resistance, its speed on return is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Equal to its launch speed"
+            },
+            {
+              "id": "B",
+              "text": "Zero"
+            },
+            {
+              "id": "C",
+              "text": "Half its launch speed"
+            },
+            {
+              "id": "D",
+              "text": "Twice its launch speed"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "At the same height, conservation of mechanical energy gives the same speed magnitude.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM026",
+          "question": "Which component of projectile velocity changes due to gravity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Vertical component"
+            },
+            {
+              "id": "B",
+              "text": "Horizontal component"
+            },
+            {
+              "id": "C",
+              "text": "Neither component"
+            },
+            {
+              "id": "D",
+              "text": "Both components equally"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Gravity acts vertically, changing the vertical component of velocity.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM027",
+          "question": "If a projectile's vertical velocity is initially 20 m/s upward, what is it after 2 s when g = 10 m/s² downward?",
+          "options": [
+            {
+              "id": "A",
+              "text": "20 m/s downward"
+            },
+            {
+              "id": "B",
+              "text": "0 m/s"
+            },
+            {
+              "id": "C",
+              "text": "40 m/s upward"
+            },
+            {
+              "id": "D",
+              "text": "10 m/s upward"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "v_y = u_y − gt = 20 − 10 × 2 = 0 m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "PM028",
+          "question": "What is the acceleration of a projectile at the top of its trajectory?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Zero"
+            },
+            {
+              "id": "B",
+              "text": "g upward"
+            },
+            {
+              "id": "C",
+              "text": "g downward"
+            },
+            {
+              "id": "D",
+              "text": "Horizontal"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Gravity acts throughout the flight, including at the highest point.",
+          "source": "Newly authored PHY101 practice question"
+        }
+      ]
+    },
+    {
+      "id": "newtons_laws",
+      "name": "Newton's Laws of Motion",
+      "questions": [
+        {
+          "id": "NL001",
+          "question": "Which of Newton's laws is also known as the law of inertia?",
+          "options": [
+            {
+              "id": "A",
+              "text": "First law"
+            },
+            {
+              "id": "B",
+              "text": "Second law"
+            },
+            {
+              "id": "C",
+              "text": "Third law"
+            },
+            {
+              "id": "D",
+              "text": "Law of gravitation"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Newton's first law states that an object remains at rest or in uniform straight-line motion unless acted on by a resultant external force.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, repeated question on inertia"
+        },
+        {
+          "id": "NL002",
+          "question": "Which equation expresses Newton's second law for a body of constant mass?",
+          "options": [
+            {
+              "id": "A",
+              "text": "F = ma"
+            },
+            {
+              "id": "B",
+              "text": "p = mv²"
+            },
+            {
+              "id": "C",
+              "text": "W = mg only"
+            },
+            {
+              "id": "D",
+              "text": "v = u + t"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "The resultant force on a constant-mass body equals its mass multiplied by its acceleration.",
+          "source": "PHY101 CA Complied Questions (Edward cares), Newton's laws questions (adapted)"
+        },
+        {
+          "id": "NL003",
+          "question": "A 5 kg object experiences a resultant force of 20 N. What is its acceleration?",
+          "options": [
+            {
+              "id": "A",
+              "text": "2 m/s²"
+            },
+            {
+              "id": "B",
+              "text": "4 m/s²"
+            },
+            {
+              "id": "C",
+              "text": "5 m/s²"
+            },
+            {
+              "id": "D",
+              "text": "10 m/s²"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "From F = ma, a = F/m = 20/5 = 4 m/s².",
+          "source": "Supplementary question"
+        },
+        {
+          "id": "NL004",
+          "question": "According to Newton's third law, action and reaction forces are:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Equal in magnitude and opposite in direction, acting on different bodies"
+            },
+            {
+              "id": "B",
+              "text": "Equal and acting on the same body"
+            },
+            {
+              "id": "C",
+              "text": "Always in the direction of motion"
+            },
+            {
+              "id": "D",
+              "text": "Unrelated in magnitude"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Interaction forces occur in equal-and-opposite pairs. They act on two different interacting bodies, so they do not cancel each other on one body.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, Newton's laws question (adapted)"
+        },
+        {
+          "id": "NL005",
+          "question": "Newton's first law applies directly in which type of reference frame?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Any accelerating frame"
+            },
+            {
+              "id": "B",
+              "text": "Inertial frame"
+            },
+            {
+              "id": "C",
+              "text": "Non-inertial frame without correction"
+            },
+            {
+              "id": "D",
+              "text": "Rotating frame in all cases"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Newton's first law defines inertial frames, in which a force-free body remains at rest or moves uniformly.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL006",
+          "question": "What is inertia?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The rate of change of velocity"
+            },
+            {
+              "id": "B",
+              "text": "The tendency of a body to resist a change in its state of motion"
+            },
+            {
+              "id": "C",
+              "text": "The force of gravity"
+            },
+            {
+              "id": "D",
+              "text": "The ability to create energy"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Inertia is the resistance of a body to changes in its motion.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL007",
+          "question": "Which property determines the inertia of a body in translational motion?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Colour"
+            },
+            {
+              "id": "B",
+              "text": "Speed"
+            },
+            {
+              "id": "C",
+              "text": "Temperature"
+            },
+            {
+              "id": "D",
+              "text": "Mass"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Mass is a measure of translational inertia.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL008",
+          "question": "A 10 kg body accelerates at 2 m/s². What resultant force acts on it?",
+          "options": [
+            {
+              "id": "A",
+              "text": "40 N"
+            },
+            {
+              "id": "B",
+              "text": "12 N"
+            },
+            {
+              "id": "C",
+              "text": "5 N"
+            },
+            {
+              "id": "D",
+              "text": "20 N"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "F = ma = 10 × 2 = 20 N.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL009",
+          "question": "A resultant force of 30 N acts on a 6 kg body. Its acceleration is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "24 m/s²"
+            },
+            {
+              "id": "B",
+              "text": "5 m/s²"
+            },
+            {
+              "id": "C",
+              "text": "0.2 m/s²"
+            },
+            {
+              "id": "D",
+              "text": "180 m/s²"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "a = F/m = 30/6 = 5 m/s².",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL010",
+          "question": "If the resultant force on a body is zero, its acceleration is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Equal to its velocity"
+            },
+            {
+              "id": "B",
+              "text": "Infinite"
+            },
+            {
+              "id": "C",
+              "text": "Zero"
+            },
+            {
+              "id": "D",
+              "text": "Equal to g always"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "From F = ma, zero resultant force gives zero acceleration.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL011",
+          "question": "A 4 kg body accelerates at 3 m/s². The resultant force is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "24 N"
+            },
+            {
+              "id": "B",
+              "text": "1.33 N"
+            },
+            {
+              "id": "C",
+              "text": "7 N"
+            },
+            {
+              "id": "D",
+              "text": "12 N"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "F = ma = 4 × 3 = 12 N.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL012",
+          "question": "Newton's third law forces act on:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Only objects with equal masses"
+            },
+            {
+              "id": "B",
+              "text": "Only stationary bodies"
+            },
+            {
+              "id": "C",
+              "text": "The same body"
+            },
+            {
+              "id": "D",
+              "text": "Two different bodies"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Action and reaction forces act on different interacting bodies.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL013",
+          "question": "A book rests on a table. The upward normal force balances which force when no other vertical forces act?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Its acceleration due to motion"
+            },
+            {
+              "id": "B",
+              "text": "Its mass"
+            },
+            {
+              "id": "C",
+              "text": "Its horizontal velocity"
+            },
+            {
+              "id": "D",
+              "text": "The book's weight"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "For vertical equilibrium, the normal reaction equals the book's weight.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL014",
+          "question": "The weight of a body of mass m near Earth's surface is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "mg"
+            },
+            {
+              "id": "B",
+              "text": "m/g"
+            },
+            {
+              "id": "C",
+              "text": "g/m"
+            },
+            {
+              "id": "D",
+              "text": "m + g"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Weight is the gravitational force on a body, W = mg.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL015",
+          "question": "What is the SI unit of force?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Joule"
+            },
+            {
+              "id": "B",
+              "text": "Watt"
+            },
+            {
+              "id": "C",
+              "text": "Newton"
+            },
+            {
+              "id": "D",
+              "text": "Pascal"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "The newton is the SI unit of force.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL016",
+          "question": "A 2 kg object has weight approximately what value when g = 10 m/s²?",
+          "options": [
+            {
+              "id": "A",
+              "text": "20 N"
+            },
+            {
+              "id": "B",
+              "text": "12 N"
+            },
+            {
+              "id": "C",
+              "text": "2 N"
+            },
+            {
+              "id": "D",
+              "text": "5 N"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "W = mg = 2 × 10 = 20 N.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL017",
+          "question": "If the same net force acts on a mass twice as large, its acceleration becomes:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Four times as large"
+            },
+            {
+              "id": "B",
+              "text": "Unchanged"
+            },
+            {
+              "id": "C",
+              "text": "Twice as large"
+            },
+            {
+              "id": "D",
+              "text": "Half"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "From a = F/m, doubling mass halves acceleration for fixed force.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL018",
+          "question": "If the mass is constant and the net force doubles, acceleration:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Remains unchanged"
+            },
+            {
+              "id": "B",
+              "text": "Becomes zero"
+            },
+            {
+              "id": "C",
+              "text": "Doubles"
+            },
+            {
+              "id": "D",
+              "text": "Halves"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Newton's second law gives acceleration directly proportional to net force.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL019",
+          "question": "Friction acts in a direction that generally:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Always points vertically upward"
+            },
+            {
+              "id": "B",
+              "text": "Always acts with the motion"
+            },
+            {
+              "id": "C",
+              "text": "Opposes relative motion or its tendency"
+            },
+            {
+              "id": "D",
+              "text": "Points toward the centre of Earth"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Friction opposes relative sliding or the tendency of surfaces to slide.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL020",
+          "question": "For a body moving at constant velocity in a straight line, the resultant force is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Equal to its mass"
+            },
+            {
+              "id": "B",
+              "text": "Equal to its momentum"
+            },
+            {
+              "id": "C",
+              "text": "Increasing"
+            },
+            {
+              "id": "D",
+              "text": "Zero"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Constant velocity means zero acceleration, so the net force is zero.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL021",
+          "question": "A 5 kg body is pulled with a net force of 15 N. Its acceleration is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "75 m/s²"
+            },
+            {
+              "id": "B",
+              "text": "5 m/s²"
+            },
+            {
+              "id": "C",
+              "text": "3 m/s²"
+            },
+            {
+              "id": "D",
+              "text": "10 m/s²"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "a = F/m = 15/5 = 3 m/s².",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL022",
+          "question": "Which law explains why passengers tend to move forward when a moving vehicle stops suddenly?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Newton's second law only"
+            },
+            {
+              "id": "B",
+              "text": "Newton's third law only"
+            },
+            {
+              "id": "C",
+              "text": "Newton's first law"
+            },
+            {
+              "id": "D",
+              "text": "Law of conservation of charge"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Due to inertia, the body tends to maintain its state of motion.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL023",
+          "question": "A force of 8 N acts east and 3 N acts west on an object. The resultant force is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "24 N east"
+            },
+            {
+              "id": "B",
+              "text": "5 N east"
+            },
+            {
+              "id": "C",
+              "text": "11 N east"
+            },
+            {
+              "id": "D",
+              "text": "5 N west"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Opposite forces subtract: 8 − 3 = 5 N east.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL024",
+          "question": "A 12 kg object is at rest on a horizontal surface. If g = 10 m/s², its weight is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "22 N"
+            },
+            {
+              "id": "B",
+              "text": "12 N"
+            },
+            {
+              "id": "C",
+              "text": "100 N"
+            },
+            {
+              "id": "D",
+              "text": "120 N"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "W = mg = 12 × 10 = 120 N.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL025",
+          "question": "When a person pushes a wall, the wall exerts a force on the person that is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Smaller in every case"
+            },
+            {
+              "id": "B",
+              "text": "Zero"
+            },
+            {
+              "id": "C",
+              "text": "In the same direction"
+            },
+            {
+              "id": "D",
+              "text": "Equal in magnitude and opposite in direction"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Newton's third law describes equal and opposite interaction forces.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL026",
+          "question": "What is the acceleration of a 10 kg body acted on by a 50 N resultant force?",
+          "options": [
+            {
+              "id": "A",
+              "text": "0.2 m/s²"
+            },
+            {
+              "id": "B",
+              "text": "5 m/s²"
+            },
+            {
+              "id": "C",
+              "text": "500 m/s²"
+            },
+            {
+              "id": "D",
+              "text": "40 m/s²"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "a = F/m = 50/10 = 5 m/s².",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL027",
+          "question": "What is the net force required to keep a 3 kg body moving at constant velocity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "3 N"
+            },
+            {
+              "id": "B",
+              "text": "9 N"
+            },
+            {
+              "id": "C",
+              "text": "0 N"
+            },
+            {
+              "id": "D",
+              "text": "30 N"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Constant velocity means acceleration is zero; therefore resultant force is zero.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "NL028",
+          "question": "A 2 kg object accelerates at 4 m/s². If a 3 N opposing force acts, what applied force is needed in the direction of motion?",
+          "options": [
+            {
+              "id": "A",
+              "text": "5 N"
+            },
+            {
+              "id": "B",
+              "text": "11 N"
+            },
+            {
+              "id": "C",
+              "text": "8 N"
+            },
+            {
+              "id": "D",
+              "text": "14 N"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "The required net force is ma = 8 N. The applied force must overcome 3 N opposing force, so it is 11 N.",
+          "source": "Newly authored PHY101 practice question"
+        }
+      ]
+    },
+    {
+      "id": "momentum",
+      "name": "Momentum",
+      "questions": [
+        {
+          "id": "MO001",
+          "question": "Linear momentum is defined as the product of:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mass and velocity"
+            },
+            {
+              "id": "B",
+              "text": "Mass and acceleration"
+            },
+            {
+              "id": "C",
+              "text": "Force and distance"
+            },
+            {
+              "id": "D",
+              "text": "Force and time squared"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Linear momentum is the product of an object's mass and velocity. It is a vector quantity.",
+          "source": "Standard PHY101 definition"
+        },
+        {
+          "id": "MO002",
+          "question": "What is the SI unit of linear momentum?",
+          "options": [
+            {
+              "id": "A",
+              "text": "kg m/s"
+            },
+            {
+              "id": "B",
+              "text": "kg m/s²"
+            },
+            {
+              "id": "C",
+              "text": "N/m²"
+            },
+            {
+              "id": "D",
+              "text": "J/s"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Momentum = mass × velocity, so its SI unit is kg × m/s = kg m/s.",
+          "source": "PHY101 CA Complied Questions (Edward cares), impulse and momentum questions (adapted)"
+        },
+        {
+          "id": "MO003",
+          "question": "A 2 kg object moves at 5 m/s. What is its momentum?",
+          "options": [
+            {
+              "id": "A",
+              "text": "2.5 kg m/s"
+            },
+            {
+              "id": "B",
+              "text": "7 kg m/s"
+            },
+            {
+              "id": "C",
+              "text": "10 kg m/s"
+            },
+            {
+              "id": "D",
+              "text": "25 kg m/s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "p = mv = 2 × 5 = 10 kg m/s.",
+          "source": "Supplementary question"
+        },
+        {
+          "id": "MO004",
+          "question": "The impulse acting on an object is equal to its:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Change in momentum"
+            },
+            {
+              "id": "B",
+              "text": "Change in mass"
+            },
+            {
+              "id": "C",
+              "text": "Final speed only"
+            },
+            {
+              "id": "D",
+              "text": "Kinetic energy"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Impulse equals force multiplied by the time interval and is equal to the change in momentum: J = Δp.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, impulse-momentum question (adapted)"
+        },
+        {
+          "id": "MO005",
+          "question": "In an isolated system with no net external force, what happens to total linear momentum?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It is conserved"
+            },
+            {
+              "id": "B",
+              "text": "It always becomes zero"
+            },
+            {
+              "id": "C",
+              "text": "It continuously increases"
+            },
+            {
+              "id": "D",
+              "text": "It changes direction in every collision"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "The law of conservation of momentum states that total momentum remains constant when the net external force on a system is zero.",
+          "source": "PHY101 PRACTICE CBT QUESTIONS, momentum conservation question (adapted)"
+        },
+        {
+          "id": "MO006",
+          "question": "What is the mathematical expression for linear momentum?",
+          "options": [
+            {
+              "id": "A",
+              "text": "p = m/v"
+            },
+            {
+              "id": "B",
+              "text": "p = F/d"
+            },
+            {
+              "id": "C",
+              "text": "p = mv"
+            },
+            {
+              "id": "D",
+              "text": "p = ma"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Linear momentum equals mass multiplied by velocity.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO007",
+          "question": "Is linear momentum a scalar or vector quantity?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Dimensionless"
+            },
+            {
+              "id": "B",
+              "text": "Scalar"
+            },
+            {
+              "id": "C",
+              "text": "Vector"
+            },
+            {
+              "id": "D",
+              "text": "Neither"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Momentum has the direction of velocity, so it is a vector.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO008",
+          "question": "A 3 kg body moves at 4 m/s. Its momentum is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "1.33 kg m/s"
+            },
+            {
+              "id": "B",
+              "text": "12 kg m/s"
+            },
+            {
+              "id": "C",
+              "text": "24 kg m/s"
+            },
+            {
+              "id": "D",
+              "text": "7 kg m/s"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "p = mv = 3 × 4 = 12 kg m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO009",
+          "question": "What is the SI unit of impulse?",
+          "options": [
+            {
+              "id": "A",
+              "text": "N s"
+            },
+            {
+              "id": "B",
+              "text": "N/m"
+            },
+            {
+              "id": "C",
+              "text": "J/s"
+            },
+            {
+              "id": "D",
+              "text": "kg/m³"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Impulse is force multiplied by time, measured in newton-seconds.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO010",
+          "question": "The impulse-momentum theorem states that impulse equals:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Change in mass"
+            },
+            {
+              "id": "B",
+              "text": "Kinetic energy"
+            },
+            {
+              "id": "C",
+              "text": "Displacement"
+            },
+            {
+              "id": "D",
+              "text": "Change in momentum"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "The impulse delivered to an object equals its change in momentum.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO011",
+          "question": "A force of 10 N acts for 3 s. What impulse is delivered?",
+          "options": [
+            {
+              "id": "A",
+              "text": "7 N s"
+            },
+            {
+              "id": "B",
+              "text": "13 N s"
+            },
+            {
+              "id": "C",
+              "text": "30 N s"
+            },
+            {
+              "id": "D",
+              "text": "3.3 N s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "J = FΔt = 10 × 3 = 30 N s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO012",
+          "question": "A 2 kg object changes velocity from 3 m/s to 7 m/s in the same direction. Its change in momentum is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "8 kg m/s"
+            },
+            {
+              "id": "B",
+              "text": "14 kg m/s"
+            },
+            {
+              "id": "C",
+              "text": "10 kg m/s"
+            },
+            {
+              "id": "D",
+              "text": "4 kg m/s"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Δp = m(v − u) = 2(7 − 3) = 8 kg m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO013",
+          "question": "The law of conservation of linear momentum applies to a system when:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kinetic energy is always zero"
+            },
+            {
+              "id": "B",
+              "text": "The net external force is zero"
+            },
+            {
+              "id": "C",
+              "text": "All objects have equal mass"
+            },
+            {
+              "id": "D",
+              "text": "The system is moving at constant speed relative to Earth only"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Total momentum is conserved when the system has no net external force.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO014",
+          "question": "In a perfectly inelastic collision, the colliding bodies:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Do not exchange momentum"
+            },
+            {
+              "id": "B",
+              "text": "Must have equal masses"
+            },
+            {
+              "id": "C",
+              "text": "Stick together after collision"
+            },
+            {
+              "id": "D",
+              "text": "Always rebound with the same speed"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "A perfectly inelastic collision is one in which the bodies stick together.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO015",
+          "question": "Which quantity is conserved in an isolated collision?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Each body's momentum separately"
+            },
+            {
+              "id": "B",
+              "text": "Each body's velocity"
+            },
+            {
+              "id": "C",
+              "text": "Total linear momentum"
+            },
+            {
+              "id": "D",
+              "text": "Kinetic energy in every collision"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Total momentum is conserved in an isolated system, although kinetic energy may not be.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO016",
+          "question": "In an elastic collision, which quantities are conserved for an isolated system?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kinetic energy only"
+            },
+            {
+              "id": "B",
+              "text": "Neither"
+            },
+            {
+              "id": "C",
+              "text": "Momentum only"
+            },
+            {
+              "id": "D",
+              "text": "Momentum and kinetic energy"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Elastic collisions conserve both total momentum and total kinetic energy.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO017",
+          "question": "A 1 kg object moving at 6 m/s collides and sticks to a stationary 2 kg object. Their common speed is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "6 m/s"
+            },
+            {
+              "id": "B",
+              "text": "2 m/s"
+            },
+            {
+              "id": "C",
+              "text": "8 m/s"
+            },
+            {
+              "id": "D",
+              "text": "3 m/s"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Conservation of momentum: (1×6 + 2×0)/(1+2) = 2 m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO018",
+          "question": "A 2 kg object moving at 5 m/s collides and sticks to a 3 kg stationary object. Common speed is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "10 m/s"
+            },
+            {
+              "id": "B",
+              "text": "5 m/s"
+            },
+            {
+              "id": "C",
+              "text": "2 m/s"
+            },
+            {
+              "id": "D",
+              "text": "3 m/s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Final speed = total initial momentum/total mass = (2×5)/5 = 2 m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO019",
+          "question": "If the momentum of a body doubles while its mass remains constant, its velocity:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Halves"
+            },
+            {
+              "id": "B",
+              "text": "Quadruples"
+            },
+            {
+              "id": "C",
+              "text": "Remains constant"
+            },
+            {
+              "id": "D",
+              "text": "Doubles"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Since p = mv, momentum is directly proportional to velocity for fixed mass.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO020",
+          "question": "For fixed mass, kinetic energy in terms of momentum is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "K = p/m²"
+            },
+            {
+              "id": "B",
+              "text": "K = p²/(2m)"
+            },
+            {
+              "id": "C",
+              "text": "K = 2mp"
+            },
+            {
+              "id": "D",
+              "text": "K = pm"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Using p = mv and K = ½mv² gives K = p²/(2m).",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO021",
+          "question": "A 0.5 kg ball moving at 8 m/s has momentum:",
+          "options": [
+            {
+              "id": "A",
+              "text": "4 kg m/s"
+            },
+            {
+              "id": "B",
+              "text": "8.5 kg m/s"
+            },
+            {
+              "id": "C",
+              "text": "16 kg m/s"
+            },
+            {
+              "id": "D",
+              "text": "0.0625 kg m/s"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "p = mv = 0.5 × 8 = 4 kg m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO022",
+          "question": "A 4 kg object initially at rest receives an impulse of 12 N s. Its final speed is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "48 m/s"
+            },
+            {
+              "id": "B",
+              "text": "4 m/s"
+            },
+            {
+              "id": "C",
+              "text": "8 m/s"
+            },
+            {
+              "id": "D",
+              "text": "3 m/s"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Impulse equals change in momentum: 12 = 4v, so v = 3 m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO023",
+          "question": "During a collision between two bodies in an isolated system, the momentum lost by one body is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Always zero"
+            },
+            {
+              "id": "B",
+              "text": "Always greater than the gain"
+            },
+            {
+              "id": "C",
+              "text": "Unrelated to the other body's momentum"
+            },
+            {
+              "id": "D",
+              "text": "Equal to the momentum gained by the other"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Total momentum conservation means the vector changes in momentum sum to zero.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO024",
+          "question": "A 1000 kg car moves at 10 m/s. Its momentum is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "1,000 kg m/s"
+            },
+            {
+              "id": "B",
+              "text": "100,000 kg m/s"
+            },
+            {
+              "id": "C",
+              "text": "10,000 kg m/s"
+            },
+            {
+              "id": "D",
+              "text": "100 kg m/s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "p = mv = 1000 × 10 = 10,000 kg m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO025",
+          "question": "A 0.2 kg ball moving at 10 m/s is brought to rest. The magnitude of its change in momentum is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "10 kg m/s"
+            },
+            {
+              "id": "B",
+              "text": "0.2 kg m/s"
+            },
+            {
+              "id": "C",
+              "text": "2 kg m/s"
+            },
+            {
+              "id": "D",
+              "text": "20 kg m/s"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Initial momentum is 0.2 × 10 = 2 kg m/s and final momentum is zero.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO026",
+          "question": "If the time of impact increases for the same change in momentum, the average force:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Increases"
+            },
+            {
+              "id": "B",
+              "text": "Remains necessarily zero"
+            },
+            {
+              "id": "C",
+              "text": "Doubles"
+            },
+            {
+              "id": "D",
+              "text": "Decreases"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Average force = change in momentum/time, so a longer impact time reduces average force.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO027",
+          "question": "A 2 kg body moving east at 3 m/s has momentum:",
+          "options": [
+            {
+              "id": "A",
+              "text": "5 kg m/s east"
+            },
+            {
+              "id": "B",
+              "text": "1.5 kg m/s east"
+            },
+            {
+              "id": "C",
+              "text": "6 kg m/s west"
+            },
+            {
+              "id": "D",
+              "text": "6 kg m/s east"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Momentum = 2 × 3 = 6 kg m/s in the direction of motion.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO028",
+          "question": "Two bodies have momenta +8 kg m/s and −3 kg m/s along a line. Their total momentum is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "−5 kg m/s"
+            },
+            {
+              "id": "B",
+              "text": "+11 kg m/s"
+            },
+            {
+              "id": "C",
+              "text": "−11 kg m/s"
+            },
+            {
+              "id": "D",
+              "text": "+5 kg m/s"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Taking opposite directions as opposite signs, total momentum = 8 − 3 = +5 kg m/s.",
+          "source": "Newly authored PHY101 practice question"
+        },
+        {
+          "id": "MO029",
+          "question": "A body of mass 2 kg has momentum 14 kg m/s. Its speed is:",
+          "options": [
+            {
+              "id": "A",
+              "text": "12 m/s"
+            },
+            {
+              "id": "B",
+              "text": "7 m/s"
+            },
+            {
+              "id": "C",
+              "text": "28 m/s"
+            },
+            {
+              "id": "D",
+              "text": "16 m/s"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "v = p/m = 14/2 = 7 m/s.",
+          "source": "Newly authored PHY101 practice question"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "topicCount": 9,
+    "note": "Questions follow the uploaded PHY101 CBT multiple-choice style. Questions drawn or adapted from the PDFs retain source labels; additional questions are clearly marked as newly authored practice questions. Time dilation and length contraction were supplemented because the uploaded PDFs did not provide clear question sets for those topics. Review against the course lecturer's notes before formal assessment."
+  }
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OMOTAYO PHY101 Practice Session</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Welcome -->
+  <main id="view-welcome" class="view welcome">
+    <div class="welcome-band">
+      <h1 id="welcome-title" tabindex="-1">OMOTAYO PHY101</h1>
+      <p>PHY101 PRACTICE SESSION</p>
+    </div>
+
+    <form id="start-form" class="welcome-card" novalidate>
+      <label for="student-name">Student name</label>
+      <input id="student-name" name="student-name" type="text" maxlength="60"
+             autocomplete="off" aria-describedby="name-error" required>
+      <p id="name-error" class="field-error" role="alert" hidden>Enter your name to start the test.</p>
+
+      <button id="start-btn" class="btn primary block" type="submit" disabled>Start practice test</button>
+      <p id="load-status" class="status" aria-live="polite">Loading questions…</p>
+
+      <div class="session-facts" aria-label="Test details">
+        <span>50 questions</span>
+        <span>25 minutes</span>
+      </div>
+      <p class="session-note">
+        Enter your name before starting. Your questions and answer options will be shuffled.
+        You can move between questions, flag difficult ones, and review your corrections after submission.
+      </p>
+      <p class="timer-note">The 25-minute timer starts when you tap Start.</p>
+    </form>
+  </main>
+
+  <!-- 2. Examination -->
+  <div id="view-exam" class="view" hidden>
+    <header class="exam-bar">
+      <dl class="meta">
+        <div><dt>Student</dt><dd id="meta-name"></dd></div>
+        <div><dt>Course</dt><dd>PHY101</dd></div>
+        <div><dt>Total questions</dt><dd id="meta-total"></dd></div>
+        <div><dt>Answered</dt><dd id="meta-answered"></dd></div>
+        <div class="timer"><dt>Time left</dt><dd id="exam-timer">25:00</dd></div>
+      </dl>
+    </header>
+
+    <div class="exam-grid">
+      <section class="question-card" aria-labelledby="q-heading">
+        <h2 id="q-heading" class="q-count" tabindex="-1"></h2>
+        <p id="q-text" class="q-text"></p>
+
+        <fieldset class="options" aria-describedby="q-text">
+          <legend class="sr-only">Choose one answer</legend>
+          <div id="options"></div>
+        </fieldset>
+
+        <div class="actions">
+          <button id="prev-btn" class="btn secondary" type="button">Previous</button>
+          <button id="next-btn" class="btn secondary" type="button">Next</button>
+          <button id="flag-btn" class="btn secondary" type="button" aria-pressed="false">Flag for review</button>
+          <button id="submit-btn" class="btn primary" type="button">Submit Test</button>
+        </div>
+      </section>
+
+      <aside class="palette" aria-labelledby="palette-heading">
+        <h2 id="palette-heading">Questions</h2>
+        <div id="palette" class="palette-grid"></div>
+        <ul class="legend">
+          <li><span class="swatch current"></span>Current</li>
+          <li><span class="swatch answered"></span>Answered</li>
+          <li><span class="swatch"></span>Unanswered</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 3. Results and review -->
+  <div id="view-results" class="view" hidden>
+    <main class="results">
+      <header class="results-head">
+        <h1 id="results-title" tabindex="-1">Test results</h1>
+        <dl class="meta">
+          <div><dt>Student</dt><dd id="res-name"></dd></div>
+          <div><dt>Course</dt><dd>PHY101</dd></div>
+          <div><dt>Total questions</dt><dd id="res-total"></dd></div>
+        </dl>
+      </header>
+
+      <section class="score-panel" aria-label="Score">
+        <div class="score-main">
+          <p class="score-label">Final score</p>
+          <p class="score-value"><span id="res-score"></span><span class="score-out" id="res-out"></span></p>
+        </div>
+        <div class="score-side">
+          <p class="score-label">Percentage</p>
+          <p id="res-percent" class="percent"></p>
+          <p id="res-remark" class="remark"></p>
+        </div>
+      </section>
+
+      <section class="breakdown" aria-label="Breakdown">
+        <div id="res-bar" class="bar" aria-hidden="true">
+          <span class="seg correct"></span><span class="seg incorrect"></span><span class="seg unanswered"></span>
+        </div>
+        <dl class="stats">
+          <div class="stat correct"><dt>Correct</dt><dd id="res-correct"></dd></div>
+          <div class="stat incorrect"><dt>Incorrect</dt><dd id="res-incorrect"></dd></div>
+          <div class="stat unanswered"><dt>Unanswered</dt><dd id="res-unanswered"></dd></div>
+        </dl>
+      </section>
+
+      <div class="results-actions">
+        <a class="btn primary" href="#review">Review answers</a>
+        <button id="new-test-btn" class="btn secondary" type="button">Take a new test</button>
+      </div>
+    </main>
+
+    <section id="review" class="review" aria-labelledby="review-heading">
+      <h2 id="review-heading">Answer review</h2>
+      <div id="filters" class="filters" role="group" aria-label="Filter questions"></div>
+      <ol id="review-list" class="review-list"></ol>
+    </section>
+  </div>
+
+  <!-- Submit confirmation -->
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-text"></p>
+      <div class="dialog-actions">
+        <button class="btn secondary" value="cancel">Return to test</button>
+        <button id="confirm-submit" class="btn primary" value="submit"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
