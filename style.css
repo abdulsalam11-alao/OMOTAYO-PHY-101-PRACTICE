@@ -116,6 +116,7 @@ h1:focus, h2:focus { outline: none; }
 .welcome-card input:focus { border-color: var(--blue-600); }
 .welcome-card input[aria-invalid="true"] { border-color: var(--bad); }
 .field-error { margin-top: 8px; color: var(--bad); font-size: 0.92rem; }
+#student-phone { margin-top: 8px; }
 .welcome-card .btn { margin-top: 20px; }
 .status { margin-top: 12px; text-align: center; color: var(--muted); font-size: 0.9rem; }
 .status.error { text-align: left; color: var(--bad); background: var(--bad-bg); padding: 10px 12px; border-radius: var(--radius-s); }
@@ -140,6 +141,43 @@ h1:focus, h2:focus { outline: none; }
 }
 .session-note { margin-top: 16px; color: var(--muted); font-size: 0.92rem; }
 .timer-note { margin-top: 10px; color: var(--muted); font-size: 0.86rem; }
+
+/* ---------- Supabase admin dashboard ---------- */
+
+.admin-view { max-width: 1100px; margin: 0 auto; padding: 32px 16px 56px; }
+.admin-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.admin-header h1 { font-size: 1.6rem; }
+.admin-header p { margin-top: 4px; color: var(--muted); }
+.admin-header-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.admin-login {
+  width: min(440px, 100%);
+  margin-top: 20px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+}
+.admin-login h2 { margin-bottom: 16px; font-size: 1.2rem; }
+.admin-login label { display: block; margin: 14px 0 6px; font-weight: 600; }
+.admin-login input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 12px;
+  border: 1.5px solid var(--blue-200);
+  border-radius: var(--radius-s);
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+}
+.admin-login input:focus { border-color: var(--blue-600); }
+.admin-login .btn { margin-top: 18px; }
+.admin-view .status { text-align: left; }
+.table-wrap { margin-top: 16px; overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-l); }
+.submissions-table { width: 100%; border-collapse: collapse; text-align: left; }
+.submissions-table caption { padding: 14px 16px; text-align: left; font-weight: 700; }
+.submissions-table th, .submissions-table td { padding: 12px 16px; border-top: 1px solid var(--line); }
+.submissions-table th { color: var(--muted); font-size: 0.85rem; }
+.submissions-table td { overflow-wrap: anywhere; }
 
 /* ---------- Shared meta list ---------- */
 
@@ -412,6 +450,12 @@ dialog p { color: var(--muted); }
 @media (max-width: 520px) {
   .welcome-band { padding: 40px 16px 84px; }
   .welcome-card { padding: 22px 18px; }
+
+  .admin-view { padding-top: 24px; }
+  .admin-header { align-items: flex-start; }
+  .admin-header h1 { font-size: 1.35rem; }
+  .admin-header-actions { flex-direction: column; }
+  .submissions-table { min-width: 620px; }
 
   .question-card { padding: 20px 16px; }
   .q-text { font-size: 1.1rem; }

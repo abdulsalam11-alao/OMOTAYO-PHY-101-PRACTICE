@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OMOTAYO PHY101 Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="view admin-view">
+    <header class="admin-header">
+      <div>
+        <h1 id="admin-title" tabindex="-1">Admin dashboard</h1>
+        <p>Shared student submissions</p>
+      </div>
+      <div class="admin-header-actions">
+        <button id="admin-refresh-btn" class="btn secondary" type="button" hidden>Refresh</button>
+        <button id="admin-signout-btn" class="btn secondary" type="button" hidden>Sign out</button>
+        <a class="btn secondary" href="index.html">Back to practice</a>
+      </div>
+    </header>
+
+    <p id="admin-status" class="status" aria-live="polite"></p>
+
+    <form id="admin-login-form" class="admin-login" hidden>
+      <h2>Admin sign in</h2>
+      <label for="admin-email">Email</label>
+      <input id="admin-email" name="email" type="email" autocomplete="username" required>
+      <label for="admin-password">Password</label>
+      <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+      <button id="admin-login-btn" class="btn primary" type="submit">Sign in</button>
+    </form>
+
+    <div id="admin-submissions" hidden>
+      <div class="table-wrap">
+        <table class="submissions-table">
+          <caption>Student submissions</caption>
+          <thead>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">Phone number</th>
+              <th scope="col">Score</th>
+              <th scope="col">Submitted</th>
+            </tr>
+          </thead>
+          <tbody id="submission-list"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="supabase-client.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

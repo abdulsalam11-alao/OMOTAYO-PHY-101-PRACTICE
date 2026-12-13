@@ -24,6 +24,8 @@
      Small helpers
      ===================================================================== */
   const $ = (id) => document.getElementById(id);
+  const supabaseClient = window.PHY101_SUPABASE.client;
+  const supabaseConfigError = window.PHY101_SUPABASE.error;
 
   // Build DOM nodes with textContent only, so question text is never parsed as HTML.
   function el(tag, attrs = {}, ...children) {
@@ -227,11 +229,12 @@
   const state = {
     bank: null,
     name: '',
+    phone: '',
     questions: [],   // the 50 questions of the current test
     answers: [],     // chosen option index per question, or null
     flagged: [],     // difficult questions marked for review
     current: 0,
-    phase: 'welcome', // welcome | exam | results
+    phase: 'welcome', // welcome | exam | submitting | results
     filter: 'all',
     remainingSeconds: TEST_SECONDS,
     timerId: null,
@@ -267,6 +270,8 @@
      ===================================================================== */
   const nameInput = $('student-name');
   const nameError = $('name-error');
+  const phoneInput = $('student-phone');
+  const phoneError = $('phone-error');
   const startBtn = $('start-btn');
   const loadStatus = $('load-status');
 
@@ -274,6 +279,12 @@
     nameError.hidden = !message;
     if (message) nameError.textContent = message;
     nameInput.setAttribute('aria-invalid', message ? 'true' : 'false');
+  }
+
+  function setPhoneError(message) {
+    phoneError.hidden = !message;
+    if (message) phoneError.textContent = message;
+    phoneInput.setAttribute('aria-invalid', message ? 'true' : 'false');
   }
 
   function showLoadError(err) {
@@ -293,8 +304,13 @@
   async function init() {
     try {
       state.bank = await loadBank();
-        loadStatus.textContent = '';
-        loadStatus.hidden = true;
+      if (!supabaseClient) {
+        loadStatus.className = 'status error';
+        loadStatus.textContent = supabaseConfigError;
+        return;
+      }
+      loadStatus.textContent = '';
+      loadStatus.hidden = true;
       startBtn.disabled = false;
     } catch (err) {
       showLoadError(err);
@@ -302,18 +318,44 @@
   }
 
   nameInput.addEventListener('input', () => setNameError(''));
+  phoneInput.addEventListener('input', () => setPhoneError(''));
 
   $('start-form').addEventListener('submit', (event) => {
     event.preventDefault();
     if (!state.bank) return;
     const name = nameInput.value.replace(/\s+/g, ' ').trim();
+    const phone = phoneInput.value.trim();
     if (!name) {
       setNameError('Enter your name to start the test.');
       nameInput.focus();
       return;
     }
-    startTest(name);
+    setNameError('');
+    const phoneDigits = phone.replace(/\D/g, '');
+    if (!/^\+?[0-9\s().-]+$/.test(phone) || phoneDigits.length < 7 || phoneDigits.length > 15) {
+      setPhoneError('Enter a valid phone number with 7 to 15 digits.');
+      phoneInput.focus();
+      return;
+    }
+    setPhoneError('');
+    startTest(name, phone);
   });
+
+  async function saveSubmission(submission) {
+    if (!supabaseClient) throw new Error(supabaseConfigError);
+    let error;
+    try {
+      ({ error } = await supabaseClient.from('submissions').insert({
+        name: submission.name,
+        phone: submission.phone,
+        score: submission.score,
+        total: submission.total,
+      }));
+    } catch (err) {
+      throw new Error(err.message);
+    }
+    if (error) throw new Error(error.message);
+  }
 
   /* =====================================================================
      Exam
@@ -337,8 +379,9 @@
     };
   }
 
-  function startTest(name) {
+  function startTest(name, phone) {
     state.name = name;
+    state.phone = phone;
     state.questions = sampleQuestions(state.bank, TEST_SIZE).map(shuffleQuestionOptions);
     state.answers = new Array(TEST_SIZE).fill(null);
     state.flagged = new Array(TEST_SIZE).fill(false);
@@ -460,6 +503,7 @@
   prevBtn.addEventListener('click', () => goTo(state.current - 1));
   nextBtn.addEventListener('click', () => goTo(state.current + 1));
   flagBtn.addEventListener('click', () => {
+    if (state.phase !== 'exam') return;
     state.flagged[state.current] = !state.flagged[state.current];
     renderQuestion();
     updatePalette();
@@ -467,7 +511,7 @@
 
   // Warn before the page is closed or refreshed in the middle of a test.
   window.addEventListener('beforeunload', (event) => {
-    if (state.phase !== 'exam') return;
+    if (state.phase !== 'exam' && state.phase !== 'submitting') return;
     event.preventDefault();
     event.returnValue = '';
   });
@@ -505,9 +549,27 @@
   });
   $('submit-btn').addEventListener('click', askToSubmit);
 
-  function submitTest() {
-    if (state.phase !== 'exam') return; // already submitted: answers are locked
+  async function submitTest() {
+    if (state.phase !== 'exam') return;
+    state.phase = 'submitting';
     stopTimer();
+    const counts = tally();
+    const score = counts.correct * MARKS_PER_QUESTION;
+    const submissionStatus = $('submission-status');
+    submissionStatus.hidden = false;
+    submissionStatus.className = 'status';
+    try {
+      await saveSubmission({
+        name: state.name,
+        phone: state.phone,
+        score,
+        total: TOTAL_MARKS,
+      });
+      submissionStatus.textContent = 'Your submission has been saved to the shared database.';
+    } catch (err) {
+      submissionStatus.classList.add('error');
+      submissionStatus.textContent = `Your submission could not be saved to Supabase: ${err.message}`;
+    }
     renderResults();
     showView('results', 'results-title');
   }
@@ -644,7 +706,9 @@
   $('new-test-btn').addEventListener('click', () => {
     stopTimer();
     nameInput.value = state.name;
+    phoneInput.value = state.phone;
     setNameError('');
+    setPhoneError('');
     showView('welcome', 'student-name');
   });
 

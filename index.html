@@ -21,6 +21,12 @@
              autocomplete="off" aria-describedby="name-error" required>
       <p id="name-error" class="field-error" role="alert" hidden>Enter your name to start the test.</p>
 
+      <label for="student-phone">Phone number</label>
+      <input id="student-phone" name="student-phone" type="tel" maxlength="24"
+             autocomplete="tel" inputmode="tel" placeholder="+234 801 234 5678"
+             aria-describedby="phone-error" required>
+      <p id="phone-error" class="field-error" role="alert" hidden></p>
+
       <button id="start-btn" class="btn primary block" type="submit" disabled>Start practice test</button>
       <p id="load-status" class="status" aria-live="polite">Loading questions…</p>
 
@@ -29,7 +35,8 @@
         <span>25 minutes</span>
       </div>
       <p class="session-note">
-        Enter your name before starting. Your questions and answer options will be shuffled.
+        Enter your name and phone number before starting. Your name, phone number, and score are sent
+        to the shared Supabase database when you submit. Your questions and answer options will be shuffled.
         You can move between questions, flag difficult ones, and review your corrections after submission.
       </p>
       <p class="timer-note">The 25-minute timer starts when you tap Start.</p>
@@ -88,6 +95,7 @@
           <div><dt>Course</dt><dd>PHY101</dd></div>
           <div><dt>Total questions</dt><dd id="res-total"></dd></div>
         </dl>
+        <p id="submission-status" class="status" aria-live="polite" hidden></p>
       </header>
 
       <section class="score-panel" aria-label="Score">
@@ -138,6 +146,9 @@
     </form>
   </dialog>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="supabase-client.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
